@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:28:05.140Z",
+  "updated_at": "2026-11-29T12:54:01.998Z",
   "source": "Google News RSS",
   "query": "\"전기요금\" OR \"한전\" OR \"전자청구서\" OR \"에너지바우처\" OR \"에너지정책\" OR \"도시가스\" OR \"가로등\" OR \"보안등\" OR \"시설물관리\" OR \"도로조명\" OR \"탄소중립포인트\" OR \"에너지 마일리지\" OR \"종이고지서\" OR \"모바일 고지서\" OR \"건물에너지관리솔루션\" OR \"전자문서중계사업자\" OR \"구좌분리\" OR \"도로과\" OR \"전수표찰\" OR \"에너지 절감 정책\" OR \"우리집 에너지 컨설팅\" OR \"빗물받이 관리 솔루션\" OR \"수목관리솔루션\" OR \"LPG 배관망\" OR \"마을 LPG 배관망\" OR \"LPG 소형저장탱크\" OR \"소형저장탱크\" OR \"LPG 판매사업자\" OR \"LPG 공급사업자\" OR \"액화석유가스 판매\" OR \"LPG 충전소\" OR \"LPG 안전점검\" OR \"LPG 고지서\" OR \"LPG 정산\" OR \"조아테크\" OR \"엔콤\" when:3d || (\"포인트\" OR \"마일리지\" OR \"전수조사\" OR \"탄소중립\" OR \"탄소절감활동\") (\"지자체\" OR \"지방자치\" OR \"지방정부\" OR \"시청\" OR \"도청\" OR \"군청\" OR \"구청\" OR \"한전\" OR \"한국전력\" OR \"전기요금\" OR \"에너지\") when:3d || \"가로등 교체\" OR \"보안등 설치\" OR \"LED 가로등\" OR \"스마트 가로등\" OR \"안심가로등\" OR \"등기구 교체\" OR \"도로조명 정비\" OR \"가로수 정비\" OR \"가로수 전정\" OR \"가지치기\" OR \"수목 병해충\" OR \"조경수 관리\" OR \"가로수 식재\" OR \"수목관리\" OR \"빗물받이 청소\" OR \"우수받이 정비\" OR \"침수 취약지역\" OR \"공공건물 에너지\" OR \"그린리모델링\" OR \"녹색건축물\" OR \"에너지 진단 사업\" when:3d || (\"인사발령\" OR \"정기인사\" OR \"전보 발령\" OR \"과장 전보\" OR \"국장 전보\" OR \"조직개편\") (\"시청\" OR \"군청\" OR \"구청\" OR \"도청\" OR \"지자체\" OR \"시장\" OR \"군수\" OR \"구청장\") when:3d || \"LPG\" (\"요금\" OR \"고지\" OR \"정산\" OR \"청구\" OR \"판매사업자\" OR \"공급사업자\" OR \"충전소\" OR \"배관망\" OR \"소형저장탱크\" OR \"안전점검\" OR \"협회\") when:3d || (\"ISP\" OR \"정보화전략계획\" OR \"정보화전략\" OR \"차세대 시스템\" OR \"차세대 빌링\" OR \"보안사고\" OR \"해킹\" OR \"정보유출\" OR \"개인정보 유출\" OR \"개인정보 유출사고\" OR \"사이버 공격\" OR \"사이버공격\" OR \"랜섬웨어\" OR \"침해사고\" OR \"보안 취약\" OR \"디도스\" OR \"DDoS\") (\"한전\" OR \"한국전력\" OR \"한전KDN\") when:3d",
   "count": 320,
@@ -349,6 +349,30 @@
       "summary": [
         "산청군 생초면 LPG배관망 구축사업 준공 완료됨",
         "배관망 신규 수용가 대상 요금고지·전자청구 수요 발생 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "“초광역 시대, 기초정부 없인 성공 없다”… 전국 시장·군수·구청장 ‘지방재정 사수’ 한목소리",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Y3dLWk41a0E0dWI3d3JYQVZ2eGlDeGtZU0VlSlBONncwYUs4STd3WWtwNHZkYlgxaXhKWGdFVE11cmtRcmUzcHl5TUJSODZvUFFWZkVnYWdfMTRGcXpYbHEtZ29VMTREbFgwWFZGSlrSAXBBVV95cUxNOGN3S1pONWtBNHViN3dyWEFWdnhpQ3hrWVNFZUpQTjZ3MGFLOEk3d1lrcDR2ZGJYMWl4SlhnRVRNdXJrUXJlM3B5eU1CUjg2b1BRVmZFZ2FnXzE0RnF6WGxxLWdvVTE0RGxYMFhWRkpa?oc=5",
+      "date": "2026-11-29",
+      "source": "전라일보",
+      "category": "local",
+      "summary": [
+        "전국 시장·군수·구청장, 초광역 시대 기초정부 역할 강조 및 지방재정 사수 촉구함",
+        "지자체 재정 이슈 부각으로 요금·공공사업 수탁 환경 변화 주시 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "산청군, 생초 LPG배관망 구축 사업 준공식",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Wc0xnOUhlTWwtYUJHNmdNOUFYQlRxTE1UVF9PUzk1c2pGTlB1aFpXc1lidjd6MW0yek1ka1NVUGFlbDZtb1BvM0pKUE9TZmdTUW5lcEk3a2k3eVNIWk1vcWhvWVZCTjFnbVE?oc=5",
+      "date": "2026-11-29",
+      "source": "경남매일",
+      "category": "energy",
+      "summary": [
+        "산청군 생초 LPG배관망 구축 사업 준공식 개최함",
+        "지역 에너지 인프라 확충으로 지자체 연계 공공요금 사업 기회 전망함"
       ],
       "ai": true
     },
@@ -3817,30 +3841,6 @@
       "summary": [
         "한전, 정보유출 고객에 최대 1천만원 금융 사기 보상보험 제공함",
         "금융 사기 피해 대비 조치, 전자청구 개인정보 보안 강화 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KDN, 2026 대한민국 커뮤니케이션대상 ‘기후에너지환경노동위원장상’ 수상",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6cVZ3dVlOenlFdUFYT19YcTZaVUVvRjdvOEo1VV9nb2FCcV9jT1lMQjJJeWFOSHhfN3hELTgwMHdxOFhuc3l0TXRZVklnUjN5elFLbVNRTmNzaVpyR3FTZklqMXd4ZF9h?oc=5",
-      "date": "2026-11-25",
-      "source": "녹색경제신문",
-      "category": "energy",
-      "summary": [
-        "한전KDN, 2026 대한민국 커뮤니케이션대상 기후에너지환경노동위원장상 수상함",
-        "그룹사 대외 커뮤니케이션 성과, 홍보·메시지 전략 참고 동향임"
-      ],
-      "ai": true
-    },
-    {
-      "title": "류재철 LG전자 대표이사 사장, 대한전자공학대상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSZUx2bk5rRGxWeVlscVo4R1hER0JaVzBqbFlmLWFoYnVfYm1IdWlPd3RfTG5GN1M5Rjk3SUhpV0hfeFpmUmVubzMzR3JNdUx3b2hlVk00TER0Mm16cVVyWUlRNlBzQ2s?oc=5",
-      "date": "2026-11-25",
-      "source": "교수신문",
-      "category": "energy",
-      "summary": [
-        "류재철 LG전자 대표이사 사장, 대한전자공학대상 수상함",
-        "전자·산업계 일반 동향, 빌링 사업 직접 연관성 낮음"
       ],
       "ai": true
     }
