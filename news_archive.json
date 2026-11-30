@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:52:11.519Z",
+  "updated_at": "2026-11-30T09:03:17.327Z",
   "source": "Google News RSS",
   "query": "\"전기요금\" OR \"한전\" OR \"전자청구서\" OR \"에너지바우처\" OR \"에너지정책\" OR \"도시가스\" OR \"가로등\" OR \"보안등\" OR \"시설물관리\" OR \"도로조명\" OR \"탄소중립포인트\" OR \"에너지 마일리지\" OR \"종이고지서\" OR \"모바일 고지서\" OR \"건물에너지관리솔루션\" OR \"전자문서중계사업자\" OR \"구좌분리\" OR \"도로과\" OR \"전수표찰\" OR \"에너지 절감 정책\" OR \"우리집 에너지 컨설팅\" OR \"빗물받이 관리 솔루션\" OR \"수목관리솔루션\" OR \"LPG 배관망\" OR \"마을 LPG 배관망\" OR \"LPG 소형저장탱크\" OR \"소형저장탱크\" OR \"LPG 판매사업자\" OR \"LPG 공급사업자\" OR \"액화석유가스 판매\" OR \"LPG 충전소\" OR \"LPG 안전점검\" OR \"LPG 고지서\" OR \"LPG 정산\" OR \"조아테크\" OR \"엔콤\" when:3d || (\"포인트\" OR \"마일리지\" OR \"전수조사\" OR \"탄소중립\" OR \"탄소절감활동\") (\"지자체\" OR \"지방자치\" OR \"지방정부\" OR \"시청\" OR \"도청\" OR \"군청\" OR \"구청\" OR \"한전\" OR \"한국전력\" OR \"전기요금\" OR \"에너지\") when:3d || \"가로등 교체\" OR \"보안등 설치\" OR \"LED 가로등\" OR \"스마트 가로등\" OR \"안심가로등\" OR \"등기구 교체\" OR \"도로조명 정비\" OR \"가로수 정비\" OR \"가로수 전정\" OR \"가지치기\" OR \"수목 병해충\" OR \"조경수 관리\" OR \"가로수 식재\" OR \"수목관리\" OR \"빗물받이 청소\" OR \"우수받이 정비\" OR \"침수 취약지역\" OR \"공공건물 에너지\" OR \"그린리모델링\" OR \"녹색건축물\" OR \"에너지 진단 사업\" when:3d || (\"인사발령\" OR \"정기인사\" OR \"전보 발령\" OR \"과장 전보\" OR \"국장 전보\" OR \"조직개편\") (\"시청\" OR \"군청\" OR \"구청\" OR \"도청\" OR \"지자체\" OR \"시장\" OR \"군수\" OR \"구청장\") when:3d || \"LPG\" (\"요금\" OR \"고지\" OR \"정산\" OR \"청구\" OR \"판매사업자\" OR \"공급사업자\" OR \"충전소\" OR \"배관망\" OR \"소형저장탱크\" OR \"안전점검\" OR \"협회\") when:3d || (\"ISP\" OR \"정보화전략계획\" OR \"정보화전략\" OR \"차세대 시스템\" OR \"차세대 빌링\" OR \"보안사고\" OR \"해킹\" OR \"정보유출\" OR \"개인정보 유출\" OR \"개인정보 유출사고\" OR \"사이버 공격\" OR \"사이버공격\" OR \"랜섬웨어\" OR \"침해사고\" OR \"보안 취약\" OR \"디도스\" OR \"DDoS\") (\"한전\" OR \"한국전력\" OR \"한전KDN\") when:3d",
   "count": 320,
@@ -965,6 +965,102 @@
       "ai": true
     },
     {
+      "title": "한전KDN, 내부통제혁신상 수상…2027년 AI 위험관리 도입",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZdGw1UjRZQmpkR2RyX3Z1Qm05WU9KNDZoejJjRmdlR1RoTlQ1c0FRSXpzVW0wMGpoZWNzeTBXcnhjWFJDWVBTSnVDYl8yUHBicUdEMy1QR2xONkRFUTZ2eTdGdnU?oc=5",
+      "date": "2026-11-30",
+      "source": "에너지안전신문",
+      "category": "energy",
+      "summary": [
+        "한전KDN 내부통제혁신상 수상, 2027년 AI 위험관리 도입 예정",
+        "공기업 AI 리스크관리 확산 흐름, 빌링 시스템 내부통제 강화 참고 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전KDN 감사실 ‘제4회 대한민국 내부통제경영대상’ 수상",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWWxmMWg2R2l6a3Q1Q3ZoM2g2VjJHVjBTYlpWYVlCeFVITk5ndk9IejhMOUctenJzS1BIdV9VT3pOdjU2X0lvNmRpOWFMMnlsTWlQb1RlMk9IcXBLTkxVN0ZtZjNJWXdGLVVuVQ?oc=5",
+      "date": "2026-11-30",
+      "source": "투데이에너지",
+      "category": "energy",
+      "summary": [
+        "한전KDN 감사실, 제4회 대한민국 내부통제경영대상 수상",
+        "한전 계열사 내부통제 역량 강화 동향으로 파악 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "무안군, 탄소중립포인트제 우수 지자체…가입자 24.3% 증가",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iUDE1NUh4ODRBbWE0REdxOWFnTWNvNjgzcFNEWHpleVNzSWhyeWJmMmFtTFpSRTlwbVdFaXFhNGhqSXBZX1VXNXpReWdTZTUyclFPVmdlSHg1aU5QUFdraQ?oc=5",
+      "date": "2026-11-30",
+      "source": "아시아경제",
+      "category": "local",
+      "summary": [
+        "무안군 탄소중립포인트제 우수 지자체 선정, 가입자 24.3% 증가",
+        "지자체 탄소포인트 연계 전자청구·요금절감 제안 기회로 활용 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "녹색에너지연구원 ‘찾아가는 신재생에너지 교육’",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVWE1GODRxZHV2OU8yN25mLWlYVFQ2czFsNm9nSjBHUHljZnpUMVd5WXZ3YW5oWDg1emVUemhRTmtEVHhkRHBPU0VOTmJVYjJBSlZEVW5iUHJjeEg2MjFxV2xLTWxFakx6YzF6OUg2cE45UQ?oc=5",
+      "date": "2026-11-30",
+      "source": "에너지데일리",
+      "category": "energy",
+      "summary": [
+        "녹색에너지연구원, 찾아가는 신재생에너지 교육 운영",
+        "지역 에너지 인식 제고 사업 확대, 지자체 협력 접점 참고 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "정부, 공공기관 R&D 투자 1.9조원 권고…에너지·원자력 집중",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ENlZVdTVWWFF0UFpWN3pObVpDNnRPLXBGSWxGbk1IR0ZqNXItMkxmbTgzUk4wdlB0RUpMN2Fma0RkODltZjJnMGF3X2R4Qk0xQzBKQVNma3FENTdLRDV4Y1BvVWd4NGVLb1ZVZ3pDaTXSAXRBVV95cUxOWWtVZWx6TTg2bHEyYlpCa3BWcVRwdDdTa1VqNUlUaXBWeHJjVlVIU0VHZzEzbjFTd2NNTkFOcjRHYlFtM3ozVDUtRmV3V0hLNDJSS09jSWYzRmtHUnl3YU9QMkkwV1piN3BfeGpxQTVpd2U1NQ?oc=5",
+      "date": "2026-11-30",
+      "source": "산경투데이",
+      "category": "energy",
+      "summary": [
+        "정부 공공기관 R&D 투자 1.9조원 권고, 에너지·원자력 집중",
+        "에너지 분야 공공 투자 확대 기조로 전망됨"
+      ],
+      "ai": true
+    },
+    {
+      "title": "북구, 금당마을에 ‘LPG 배관망’ 설치 완료...주민 숙원 해결",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJUnhLdmtLVmJURkE5VUM3dFk4OGV2WmltWEN1eUpsQ0pGbHNjMmVPbmYydERKV3R3d0RLYnBkSURDc1owXzlpWGFsSWFtdENVUU1Eb2Vod2MyT05JVmRpbV91R2VqNGsyV3c?oc=5",
+      "date": "2026-11-30",
+      "source": "전남인뉴스",
+      "category": "energy",
+      "summary": [
+        "북구, 금당마을 LPG 배관망 설치 완료로 주민 숙원 해결",
+        "지역 에너지 인프라 확충 사례로 지자체 협력 동향 참고 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "전남광주 북구, 금당마을에 ‘LPG 배관망’ 설치 완료",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyLWFiTkFoTURlVnplS1c0U01PRTdMRW1FeGNXVllyejhUUWdGZ1Q3ZkhqMWZYOWtIbGFFcHRrMmdFYUpxSFo2dWxoUGpIam1YSWI0U0JGNjJJLXhuZkFEa2ZTeWpSejZCamo2TnRB?oc=5",
+      "date": "2026-11-30",
+      "source": "https://www.theleader.co.kr/",
+      "category": "energy",
+      "summary": [
+        "전남광주 북구, 금당마을 LPG 배관망 설치 완료",
+        "지자체 주도 에너지 공급사업 확대 흐름으로 파악 가능"
+      ],
+      "ai": true
+    },
+    {
+      "title": "북구 금당마을, LPG 배관망 구축…주민 숙원 해결",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGUHp0Z1YtdElYbF9wNkpnNmpNVWdSZXpBeEd2aXY3bnZ4TUtJZ1Z6cDFicXNOeHVjaXpBNHdSd1FqT0thQXB0bi1jUlNIaGNKU2FiQU9RSkhaWHR2VzhucHRLV3dtc3lWbWJuRdIBcEFVX3lxTE92aURlekR0M1FMdGJVU2ZHLUQ1d1JYYXFOMVc2RVZ6ZGNjLUJiTElNd1JGT20wZWRnUV9XSXpocVRodHNwTE1YNUNEV1Q4Z3NpcVZ6MGtUVm1FdFBNTm12QXNQSERCWjFRdWRCMjFSSEU?oc=5",
+      "date": "2026-11-30",
+      "source": "남도일보",
+      "category": "energy",
+      "summary": [
+        "북구 금당마을 LPG 배관망 구축으로 주민 숙원 해결",
+        "지역 에너지 복지 인프라 사업 지속 동향 참고 가능"
+      ],
+      "ai": true
+    },
+    {
       "title": "한전, 에너지 공기업 최초 ‘굿 인플루언서 어워즈’ 수상",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2hWdHBtWUdwZ25Zamx5RzJ5NVJTOWg4N2hSMHBrT2FZMzlUQXZmbFhid3pSeFF0UG1yMVRmbHg0WG53SmZmUDNmMS1RdVp6a0FlV0pGXzFfeEZ5VFpWWWxtOUNqQUJfX3RzR3EzUFBSTGtDaFYxQ2FFRTJqRGxnM2ZjTVbSAZgBQVVfeXFMTXYtOTVlamJ3SnhWR1MyNUZDcFRhY1pNOGtTSXNCZjJLMHFERXQxVHRHWXhray1lSjhhTTNzWVFFQm5GUEtfV1Nnd1lzV194VE1ab3M0cjdvVmpPNVlmeVBqUzE0RGMyZzRiREZCUWxCS0JFR2YtRWgtNlIwT2MxZG1ROE54cGdURVNla0N0b2FwUmRkNnRfRkc?oc=5",
       "date": "2026-11-29",
@@ -1393,6 +1489,30 @@
       "summary": [
         "산청군 생초 LPG배관망 구축 사업 준공식 개최함",
         "신규 가스 공급 세대 확정, 요금 청구 연계 영업 접점 검토 가능함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "제주에서 한낮에 세탁기를 돌리면 전기요금이 반값 되는 날은",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByYnVtMHlGWDhXTGRsVlB4YVF3WnQ4alhzdHA0NGpPY2xDTTlyT184T3lTMm9Ia2NoY2VkdGN5NHJ6clY1QjBLdFNodHZqajhCUHdnUXZyTWoxN0x5dTRrRVhTdXJCSzd0Smow0gFvQVVfeXFMT3REa3BWRFd3WXRaSmhPNXdqcXJHVERPQ0JabHZGc1ZyQ25wN0Zib2dDblU0WXJWdHdKYVg4RDZwYjNVa2p3cHRFWEdQbXZlMmI3WDZzODJaRU0wSWVNaXpCbGU3Y0V6ekdmaE96Yl9F?oc=5",
+      "date": "2026-11-29",
+      "source": "사례뉴스",
+      "category": "energy",
+      "summary": [
+        "제주, 한낮 세탁기 사용 시 전기요금 반값되는 요금제 소개",
+        "시간대별 요금제 확산, 전자청구서 요금절감 안내 서비스 접목 기회"
+      ],
+      "ai": true
+    },
+    {
+      "title": "이천 중리동, 겨울철 대비 빗물받이 정비활동…이천남초 일원서 18명 참여",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Mkdtc09uY1N0R2EwUlVGY1dETFhrZTRNbHh1U3ZRTWlTYUhJNmQxTzVxR2k5N2k5WlBLLTlvZWRSOHRfRHFyTUFPVHRheFgyemtnZmRWRnZUbEpIWFozRWRRVHlFbUFkdXpN?oc=5",
+      "date": "2026-11-29",
+      "source": "팔당유역신문",
+      "category": "energy",
+      "summary": [
+        "이천 중리동, 겨울철 대비 빗물받이 정비활동 18명 참여",
+        "지역사회 환경정비 활동 동향으로 관련성 낮음"
       ],
       "ai": true
     },
@@ -2741,6 +2861,18 @@
       "ai": true
     },
     {
+      "title": "2035년 제주 '재생에너지 100%' 섬 된다…2030년엔 신차 전부 전기차",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zSE9jZjRuaWZjMGJ0X09PRmttN1JMNGxHVzJ3bjAzcFZUT3h3TENEaWJBLW9oNGI1clZoYjFaVUt5UlJnNDFUX05UR3hPYWhyUnR0SVBIczhBNFItak9aT3h6Z0tiNUt2MnfSAWpBVV95cUxPc0hPY2Y0bmlmYzBidF9PT0ZrbTdSTDRsR1cyd24wM3BWVE94d0xDRGliQS1vaDRiNXJWaGIxWlVLeVJSZzQxVF9OVEd4T2FoclJ0dElQSHM4QTRSLWpPWk94emdLYjVLdjJ3?oc=5",
+      "date": "2026-11-27",
+      "source": "파인드비",
+      "category": "energy",
+      "summary": [
+        "제주, 2035년 재생에너지 100% 섬 목표, 2030년 신차 전부 전기차",
+        "재생에너지·전기차 확대로 전력 사용·요금 구조 변화 전망"
+      ],
+      "ai": true
+    },
+    {
       "title": "한전KPS, 발전소 피지컬 AI 도입 추진…정비 안전·효율 높인다",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ic0VJNldNYUhPVEhocnZVUkFCNm5Qd3RlcHAydURiY18tMkxxaUFYaHluV2NSOXBpUi1yNWdDd05KdVoyYVpyd25mWXpJNUJXT0s1emhaYWg3UDcwTXc?oc=5",
       "date": "2026-11-26",
@@ -3709,138 +3841,6 @@
       "summary": [
         "행안부, 빗물받이 정비 우수사례집 발간, 올해 898만 회 정비",
         "지자체 재난대응 사업 성과 공유, 공공 협업 기회 주시 필요"
-      ],
-      "ai": true
-    },
-    {
-      "title": "대구 서구 겨울 앞두고 도심 가로수 정비 작업",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jWWxnYXgxOHpZeWYwSlRzMXMxY0xjYjhNck1xODlPLXlBaHBEZTQ4aVY1YWwyVnJvVGhrUXZTNFZPM2p2bURveUFvb3dXQVltN01wYi1JZ0VvNnhpaEtjRXZheUlDWkdWUm1TQ1RoOHHSAXRBVV95cUxOWHBKcm4wdnZlcHdPUU9QV1lYVXdxT2FGS05PS2NtU0REREZUaXgzQUVQdEZ4MHJwT0pycjNJT09BVXdjR2Y2cDdiN0J2bEJTRnAxNURkVkJtaFZ0UjVFYU9DZGVpTWcwakJ5MnpLUktuV2c3OQ?oc=5",
-      "date": "2026-11-26",
-      "source": "뉴스클레임",
-      "category": "local",
-      "summary": [
-        "대구 서구, 겨울 앞두고 도심 가로수 정비 작업 실시함",
-        "지자체 동절기 대비 도시관리 수요 지속 발생 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "빗물받이 898만회 정비…전국 누적 정비율 212% 달성",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDlEVVc1eTN1WllYT01tQnYwMGZKZDVPTkJ4UThTelJPZG90UDE4WGxGTUt3ckVnNUZCcjVrdTJGTWdCSTBBWXZGakQ4ckd5bTJiZElqaFJZRHo3NEtvbEU1MldFVWRSREE2NjlMNzM3TlZiYmVIMno4MEx1bERSLQ?oc=5",
-      "date": "2026-11-26",
-      "source": "이데일리",
-      "category": "energy",
-      "summary": [
-        "빗물받이 898만 회 정비, 전국 누적 정비율 212% 달성함",
-        "공공 인프라 정비 성과 지표화 확대, 정책 동향 참고"
-      ],
-      "ai": true
-    },
-    {
-      "title": "기후부·행안부, 침수 피해 예방 정비 성과 공유",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04Rk90Vy1DRXRlWHJNdjE5aVN3c0xpWnE2dHlkUkhicFlELVljVjR4SU55UTMta201bUhkdHJUcTVDM3k2dkJkQ1JlUEZ1NjFRV29nczBJcmlVTlN5U2MyV1NYUHNQZWM5UkRJWENR?oc=5",
-      "date": "2026-11-26",
-      "source": "투데이에너지",
-      "category": "energy",
-      "summary": [
-        "기후부·행안부, 침수 피해 예방 정비 성과 공유함",
-        "부처 협업 기반 재난예방 정책 강화 흐름 확인됨"
-      ],
-      "ai": true
-    },
-    {
-      "title": "기후부, 올해 전국 빗물받이 898만 회 정비 우수사례 30건 사례집 발간·배포",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VX1RqQnRjb3ZBbEU0M2x4OVhxMXFLaEIxNUtpTldOLXVpYlVhaEJIZU1CVGhGZ1lETmFFaTltdmE5eHk5OXZvTXZ1dW1NZGNpam5HaVJoVUIyMG5GcXZCdl9BYWNyZnhL?oc=5",
-      "date": "2026-11-26",
-      "source": "OTN뉴스",
-      "category": "energy",
-      "summary": [
-        "기후부, 빗물받이 898만 회 정비 우수사례 30건 사례집 발간·배포",
-        "지자체 대상 사례집 배포로 공공사업 표준화 확산 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "전국 빗물받이 898만회 정비…침수 예방 우수사례 30건 공개",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRDA2cUc0Y3JkdGNfY1Y2SDF3ajE3N1NKdm93VWl4bTdvTUl5b2lQWXA3MGJkbVFBSklMd3V0czRjTnc5d25OZkVYM0J4aGxhVF9OdUpuU0ppTnptRk16TmVBd2hFVDNxdmxFT0VfVTQzSk5WcTdTbHZrTlJocllybFY2Q1hocmdod051eDlHQkx5VVpUdUZVMEs0RXdSSDdOdU0yTm9xY0xocTVpZzlSd2ZkZ010OVBIWWRnWWh3bnBnelpPb1ZQN2gwdUtJbkwtVjVCMFVTLXZyd3dYSDRacE9qY25BNUVEUnV2ajZmSlZrdW56WGFIbkxFVFhXbEFNRWVV?oc=5",
-      "date": "2026-11-26",
-      "source": "데일리안",
-      "category": "energy",
-      "summary": [
-        "전국 빗물받이 898만 회 정비, 침수 예방 우수사례 30건 공개",
-        "지자체 재난예방 사업 성과 공개, 공공시장 동향 참고"
-      ],
-      "ai": true
-    },
-    {
-      "title": "대구광역시 서구, 국채보상로 등 주요 10개 노선 가로수 전정…겨울철 안전·미관 확보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRVNkdFN1Z2U5STI1amdCdjJweXJiTk1OOHg3TnFSR19BcU1WNkxoX3NXZEppdVNGYU1oYXBHUjJPc0pYVWFaV2xjVWlDSUhNN040ckFnNC1mSUFDOFIxMjZuQld5VmE4?oc=5",
-      "date": "2026-11-26",
-      "source": "더쎈뉴스",
-      "category": "local",
-      "summary": [
-        "대구 서구, 국채보상로 등 10개 노선 가로수 전정 실시함",
-        "지자체 도시미관·안전 관리 사업 지속 추진 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "예산군 ‘홍수비상구’ 31곳, 빗물받이 정비 우수사례",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tSVJRaEJQWE15UWkxQ1FDMG5kdjZoS3ZESDZKZjVlUHdpeHd4eXFUWWx2MDR4YzFjSV8zOFFWMWlKMTFZa29sWnRVYWRSMmNNRENORXFVTFdGSUJJYmxJcmw1SFF5UQ?oc=5",
-      "date": "2026-11-26",
-      "source": "비건뉴스",
-      "category": "energy",
-      "summary": [
-        "예산군 홍수비상구 31곳, 빗물받이 정비 우수사례 선정됨",
-        "예산군 재난예방 사업 성과 부각, 지자체 협업 대상 참고"
-      ],
-      "ai": true
-    },
-    {
-      "title": "마포구, 주요 도로 가로수 정비…보행 안전·그늘 확대",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RZHVNcTBnOUdZeW5OckYtTTNTZ2hXMUQ5Q2xHdDQ2TzJ0ZmoxSXRYTEJNT0c2TlBFQlJVUk8zTDRkZ09xTk51QVA5T2NDcnVEY0FveW9MTUQwaUpQdkR0c1A5NlFzcm9BZDY2cHdfd9IBc0FVX3lxTE5WNnhYRDBfRFVJU3FXLUpraThUR0cwTllWbldobWU4d19XVjZtRExfM1o3TnFCYlZRZ1cxcE42eVRYT2JfbmFvRHMtZkJzLWI1U1lhaXp6S0k5anJoVDN5Ym5FNEE0eG9UOWFkSEYzeVNhSjQ?oc=5",
-      "date": "2026-11-26",
-      "source": "데일리한국",
-      "category": "local",
-      "summary": [
-        "마포구, 주요 도로 가로수 정비로 보행 안전·그늘 확대함",
-        "지자체 생활밀착 도시정비 사업 지속 확대 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "대구 서구, 동절기 대비 가로수 전정 공사 실시",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSU8tN1dKc3VvUVBNZkdBX0FfWHJldXViZjM2TXh6UDhpZEtkVXBsVDBadmsyWE10dGpHUEI2bUUxNnFQWFpiNGk1NjFodGVzRU5TVGhaTUNWUGFMRWhIcU1Ga3NrYTB1Z0IwVFdrRW84QQ?oc=5",
-      "date": "2026-11-26",
-      "source": "웹이코노미",
-      "category": "local",
-      "summary": [
-        "대구 서구, 동절기 대비 가로수 전정 공사 실시함",
-        "지자체 계절별 도시관리 수요 꾸준히 발생 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "서울대공원 붉은사슴에 가지치기 나무 놓는 이유",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45dFRXLWJCN2RMMDN1Y3RWMWtaVjUzbW1LUmRtNDlXWENaNS05UHAzeVBEZHlSZ1ltd2dEeE9DWWZHa19kcnNCX3lfU1FxcWhkYzlNT2lGcDFwQ19yMEgxSkJjN19QZw?oc=5",
-      "date": "2026-11-26",
-      "source": "비건뉴스",
-      "category": "local",
-      "summary": [
-        "서울대공원, 붉은사슴에 가지치기 나무 제공 이유 소개함",
-        "공원 운영 관련 일반 소식, 사업 연관성 낮음"
-      ],
-      "ai": true
-    },
-    {
-      "title": "옥천군 농정 조직개편에 대한 충언",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uMTlhXzlPcE9EWk9SZU9YSE1YT3REOWMzU19WTW43QlRHSEZrLXFDUW5EbkdlMEdoQktNVHNLT0hxWFZ3RFpNTE4zSTZGdTZBbFFMQWRjakRLOVFKNGFDVnR3?oc=5",
-      "date": "2026-11-26",
-      "source": "충북일보",
-      "category": "local",
-      "summary": [
-        "옥천군 농정 조직개편에 대한 충언 담은 기고 게재됨",
-        "지자체 조직개편 논의 동향, 담당 창구 변동 가능성 참고"
       ],
       "ai": true
     }
