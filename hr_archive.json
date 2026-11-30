@@ -1,13 +1,79 @@
 {
-  "updated_at": "2026-11-29T07:10:27.253Z",
+  "updated_at": "2026-11-30T08:02:15.147Z",
   "sources": [
     "시정일보 RSS(피플/전체)",
     "지역지 직접 RSS(동부뉴스·투데이군산·당진신문·영남투데이·수원일보·금강일보·디트뉴스·전북중앙·남도일보·광주드림·경북일보·울산제일일보·제주의소리·세종의소리)",
     "구글 뉴스 RSS",
     "기사 본문 보강"
   ],
-  "count": 413,
+  "count": 417,
   "records": [
+    {
+      "date": "2026-11-30",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196487",
+      "source": "금강일보",
+      "title": "[인사] 과학기술연합대학원대학교(UST) 인사발령",
+      "region": "",
+      "kinds": [],
+      "people": [
+        {
+          "name": "김희권",
+          "dept": "학사실장",
+          "rank": ""
+        },
+        {
+          "name": "정주현",
+          "dept": "입학실장",
+          "rank": ""
+        },
+        {
+          "name": "김진석",
+          "dept": "기획예산실장",
+          "rank": ""
+        },
+        {
+          "name": "김현성",
+          "dept": "산학협력실장",
+          "rank": ""
+        },
+        {
+          "name": "조용선",
+          "dept": "인사경영실장",
+          "rank": ""
+        },
+        {
+          "name": "신인식",
+          "dept": "총무재무실장",
+          "rank": ""
+        },
+        {
+          "name": "박기범",
+          "dept": "전문대학원 TF 팀장",
+          "rank": "팀장"
+        }
+      ],
+      "hit": true
+    },
+    {
+      "date": "2026-11-30",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=817798",
+      "source": "디트뉴스",
+      "title": "이기진 충남문화관광재단 대표이사 취임",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-11-30",
+      "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1058534",
+      "source": "전북중앙",
+      "title": "김경곤 오수반려문화도시 추진협의회장 취임",
+      "region": "임실군",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
     {
       "date": "2026-11-29",
       "url": "https://news-s.kr/articles/L2611291502593df0",
@@ -74,6 +140,16 @@
         }
       ],
       "hit": true
+    },
+    {
+      "date": "2026-11-29",
+      "url": "http://www.ujeil.com/news/articleView.html?idxno=396064",
+      "source": "울산제일일보",
+      "title": "UPA, 항만위원 신규 임명으로 경영 전문성 강화",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
     },
     {
       "date": "2026-11-28",
