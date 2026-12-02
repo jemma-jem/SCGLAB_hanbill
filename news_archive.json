@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:05:11.769Z",
+  "updated_at": "2026-12-02T22:36:20.857Z",
   "source": "Google News RSS",
   "query": "\"전기요금\" OR \"한전\" OR \"전자청구서\" OR \"에너지바우처\" OR \"에너지정책\" OR \"도시가스\" OR \"가로등\" OR \"보안등\" OR \"시설물관리\" OR \"도로조명\" OR \"탄소중립포인트\" OR \"에너지 마일리지\" OR \"종이고지서\" OR \"모바일 고지서\" OR \"건물에너지관리솔루션\" OR \"전자문서중계사업자\" OR \"구좌분리\" OR \"도로과\" OR \"전수표찰\" OR \"에너지 절감 정책\" OR \"우리집 에너지 컨설팅\" OR \"빗물받이 관리 솔루션\" OR \"수목관리솔루션\" OR \"LPG 배관망\" OR \"마을 LPG 배관망\" OR \"LPG 소형저장탱크\" OR \"소형저장탱크\" OR \"LPG 판매사업자\" OR \"LPG 공급사업자\" OR \"액화석유가스 판매\" OR \"LPG 충전소\" OR \"LPG 안전점검\" OR \"LPG 고지서\" OR \"LPG 정산\" OR \"조아테크\" OR \"엔콤\" when:3d || (\"포인트\" OR \"마일리지\" OR \"전수조사\" OR \"탄소중립\" OR \"탄소절감활동\") (\"지자체\" OR \"지방자치\" OR \"지방정부\" OR \"시청\" OR \"도청\" OR \"군청\" OR \"구청\" OR \"한전\" OR \"한국전력\" OR \"전기요금\" OR \"에너지\") when:3d || \"가로등 교체\" OR \"보안등 설치\" OR \"LED 가로등\" OR \"스마트 가로등\" OR \"안심가로등\" OR \"등기구 교체\" OR \"도로조명 정비\" OR \"가로수 정비\" OR \"가로수 전정\" OR \"가지치기\" OR \"수목 병해충\" OR \"조경수 관리\" OR \"가로수 식재\" OR \"수목관리\" OR \"빗물받이 청소\" OR \"우수받이 정비\" OR \"침수 취약지역\" OR \"공공건물 에너지\" OR \"그린리모델링\" OR \"녹색건축물\" OR \"에너지 진단 사업\" when:3d || (\"인사발령\" OR \"정기인사\" OR \"전보 발령\" OR \"과장 전보\" OR \"국장 전보\" OR \"조직개편\") (\"시청\" OR \"군청\" OR \"구청\" OR \"도청\" OR \"지자체\" OR \"시장\" OR \"군수\" OR \"구청장\") when:3d || \"LPG\" (\"요금\" OR \"고지\" OR \"정산\" OR \"청구\" OR \"판매사업자\" OR \"공급사업자\" OR \"충전소\" OR \"배관망\" OR \"소형저장탱크\" OR \"안전점검\" OR \"협회\") when:3d || (\"ISP\" OR \"정보화전략계획\" OR \"정보화전략\" OR \"차세대 시스템\" OR \"차세대 빌링\" OR \"보안사고\" OR \"해킹\" OR \"정보유출\" OR \"개인정보 유출\" OR \"개인정보 유출사고\" OR \"사이버 공격\" OR \"사이버공격\" OR \"랜섬웨어\" OR \"침해사고\" OR \"보안 취약\" OR \"디도스\" OR \"DDoS\") (\"한전\" OR \"한국전력\" OR \"한전KDN\") when:3d",
   "count": 320,
@@ -37,6 +37,30 @@
       "summary": [
         "연말연시 조직개편 앞두고 복무관리 강화 방침 발표함",
         "공기업 조직·인사 변동기 대응 일반 동향으로 참고함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전,「지역사회공헌 인정제」4년 연속 인정기관 선정 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BRUlvNnZ3VU5NWG1oZmhCdXUwRDFwWjRqR1NhXzVzVGJWTzRaeGxpVDF6eWgzSEJaZFBlRUJQYkljX0pPbU9qVlNNMA?oc=5",
+      "date": "2026-12-03",
+      "source": "더코리아",
+      "category": "energy",
+      "summary": [
+        "한전, 지역사회공헌 인정제 4년 연속 인정기관 선정됨",
+        "공기업 사회공헌 신뢰도 상승, 지자체 협력사업 제휴 여건 양호함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "농어촌 청소년도 AI·코딩 배운다…한전KDN, 영암에 ‘IT움’ 62호 조성",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53Mno4aHdTcUJHaXU5VTU1R0FqRnZyeGotaG1FNFRDdTZTUzNaUXdtb0VXelJxdUlhQXdrMjBNNkNjZmJPQTFVXzdBemRkT2xGUjlLY0ZBYXE2NENjVGZkcjZvNUU?oc=5",
+      "date": "2026-12-03",
+      "source": "베타뉴스",
+      "category": "energy",
+      "summary": [
+        "한전KDN, 영암에 IT움 62호 조성해 농어촌 청소년 AI·코딩 교육 지원함",
+        "에너지 공기업 디지털 교육 확산, 지역 밀착형 사업 연계 참고 가능함"
       ],
       "ai": true
     },
@@ -649,6 +673,42 @@
       "summary": [
         "김정은 국빈방문에도 북대사관 체류, 도청·생체정보 유출 우려함",
         "에너지·빌링 무관, 외교·보안 일반 동향으로 참고함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "(참고) 탄소중립 시대 바람직한 에너지믹스 대국민 정책토론회 개최",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzY0b3hYdTVJWTNoT055QWpfSWM2V09PVkZOemxsV1g3UnM2eDNDeHRGVjgzM1Z2aHpqd2VDbHp4dUV4eHhkd2pCaW5OTDhpXzJ5M2lldEYxRDE4RWxSV1ZfdDZZbkpfUXp6MVo5cmdQUmpmYXlvOTlCZFI0OXR1TWE2MA?oc=5",
+      "date": "2026-12-02",
+      "source": "서울Pn",
+      "category": "local",
+      "summary": [
+        "탄소중립 시대 에너지믹스 대국민 정책토론회 개최됨",
+        "에너지 전환·정책 방향 동향 파악, 요금제도 변화 모니터링 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "LPG 건물에 LNG 보일러 설치…사망사고 낸 시공·가스업자 집유",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BM3pPQ1lpY3MwRVpDM053YndOc1FaZTNQMW1nOGt2TElmeGlaZWg0dEpkbVhmWFlpZUdSQ0RCcW1PX2szMF91Q1FGWVJibUowbWY4c2NmZWVxWXFYY1Rld9IBYEFVX3lxTE9BM3pPQ1lpY3MwRVpDM053YndOc1FaZTNQMW1nOGt2TElmeGlaZWg0dEpkbVhmWFlpZUdSQ0RCcW1PX2szMF91Q1FGWVJibUowbWY4c2NmZWVxWXFYY1Rldw?oc=5",
+      "date": "2026-12-02",
+      "source": "연합뉴스",
+      "category": "energy",
+      "summary": [
+        "LPG 건물에 LNG 보일러 설치해 사망사고 낸 업자 집행유예 선고됨",
+        "가스 안전관리 강화 기조, 안전 관련 지자체 사업 수요 증가 전망함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "LPG 기숙사에 LNG 보일러 설치해 근로자 숨져…업자들 집유",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldEd2M2J3QmlKTEtIMzlEcnFCdDJMczFSamRRdktMRkVRMm9JY1FUMU1EQm84MUtwbjBZQms4YmZiN2wxbWFuLUtZQVU3amh0MUN3?oc=5",
+      "date": "2026-12-02",
+      "source": "شبكة تواصل الإخبارية",
+      "category": "energy",
+      "summary": [
+        "LPG 기숙사 LNG 보일러 설치로 근로자 사망, 업자 집행유예됨",
+        "가스 안전사고 경각심 확산, 안전점검 연계 서비스 관심 필요함"
       ],
       "ai": true
     },
@@ -1729,6 +1789,54 @@
       "summary": [
         "밀양시 5국 체제 조직개편, 내년 1월 시행 목표함",
         "지자체 조직개편 시 담당 부서·사업 접점 재확인 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "제주시, 탄소중립포인트제 인센티브 지급",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KcnFtREdBengtWTNvRDdnNzB4cmJWVWJfaTM0Y1FLRExNSFpKZEVLMEMxNDgzLTlaQk5tOThxVlUwdGlNbEZFLTRlQTNkV3Nua29CMTRiVWVuMXZPSU0xadIBYEFVX3lxTE1KcnFtREdBengtWTNvRDdnNzB4cmJWVWJfaTM0Y1FLRExNSFpKZEVLMEMxNDgzLTlaQk5tOThxVlUwdGlNbEZFLTRlQTNkV3Nua29CMTRiVWVuMXZPSU0xaQ?oc=5",
+      "date": "2026-12-01",
+      "source": "연합뉴스",
+      "category": "local",
+      "summary": [
+        "제주시, 탄소중립포인트제 인센티브 지급 시행함",
+        "지자체 탄소포인트 사업 확대, 전자청구 연계 인센티브 접목 여지 있음"
+      ],
+      "ai": true
+    },
+    {
+      "title": "'쓰레기통' 된 빗물받이...\"바다로 가기 전에 막아야\"",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fV0lPMnNiZXJOYlc0b0hhV2hzTklmc3BPOHRLNjg5dkdaQXZkZ1ZIYWR0TWhMSF9IcFI4QWk1cGNIcC1aUHhXS2dKd0RiaWswUXlXTWdtMkNLblI1SDJYeU5IcVJZYnE0WHlVcWhn0gFyQVVfeXFMUFJ1d1lBM0E5dEdkWEEyTlp5UFhSdHhGaFFVdnp4STFpNl9VZjk4TmREamJJY2lKZ3d6VXk5QTZYblRVUmZUT2M1cnJBdzB4aC00QzRnVHhSNEZFbmdHaDRZdFdKOHlNV1BDc281T1IxREl3?oc=5",
+      "date": "2026-12-01",
+      "source": "뉴스펭귄",
+      "category": "energy",
+      "summary": [
+        "쓰레기통 된 빗물받이, 바다 유입 전 차단 필요성 제기됨",
+        "환경·도시관리 이슈로 에너지·빌링 관련성 낮음, 일반 동향 참고함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "석유화학용 LPG물량 급감…1~3분기도 LPG수요 감소세 여전",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5VWJyQkRyZTFOaTZmcWU3a28wMEdxQ3FJQ1F2R3RaX2toZHlEaXRRWm8tYkZJSlJra0E0cG1LMEh3c3R6M0tWS1Mycm05RjQwWUlNdm9MX1phNXNRdEJZcmZXd0gwRk3SAWtBVV95cUxPVno3VGhnel92Z0FUenQ3aXM2VTZxMUN6SUJtblJhckdORUl4c19DWkpmbHlLaTRmTHREQnd1OXFLUTNBSThnQkgzenFVTGpMV1Z3RmVIelAwWU9ja1NFV1ZQbXJyV241ZHpPQQ?oc=5",
+      "date": "2026-12-01",
+      "source": "이투뉴스",
+      "category": "energy",
+      "summary": [
+        "석유화학용 LPG 물량 급감, 1~3분기 LPG 수요 감소세 지속됨",
+        "LPG 수요 위축 지속, 전력 등 대체 에너지 전환 흐름 주목 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "박원종 전남광주특별시의원 \"주민 체감 LPG 지원, 추경서 챙겨야\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUWJGR3VpNVdKSWVTRnFTSk10WG01YjlxZDlHZXoxV3BneThZWlBRRzZuaGJNUm5hT0JMTTdpRkJFMm9YOUVvdTdrVmF5NUpReEh0RWM1TndFTVA1?oc=5",
+      "date": "2026-12-01",
+      "source": "뉴스핌",
+      "category": "local",
+      "summary": [
+        "박원종 시의원, 주민 체감 LPG 지원 추경 반영 촉구함",
+        "지자체 에너지복지 예산 확대 기류, 공공 요금지원 사업 기회 전망함"
       ],
       "ai": true
     },
@@ -3041,6 +3149,54 @@
       "ai": true
     },
     {
+      "title": "인제군, 기린면 서리 1.5km 밤길 밝힌다...안심가로등 설치 완료",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q1hDZmJJNmo1RGhfbFdzbU5BVFEwX1NWdXV5aHp6cXhNR1pvYWZkSzMwTmhxR1dKVnZnanRlb1NVZzhyZHBv?oc=5",
+      "date": "2026-11-30",
+      "source": "시사줌뉴스",
+      "category": "local",
+      "summary": [
+        "인제군, 기린면 서리 1.5km 안심가로등 설치 완료함",
+        "지자체 생활SOS·전력 인프라 사업 지속, 지역 밀착 수요 참고함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "E1, 12월 국내 LPG 공급가 동결",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VGdibEdFYUdOR0VqS3pQcl9vZHU1SW9tZmFKQ2Z1R2k0NmVuR1VwS2lleWtONklkMGRJVmUwS05GVDZDeF9veEVyRFpGRERHeTNMZGZTam9CQQ?oc=5",
+      "date": "2026-11-30",
+      "source": "파이낸셜뉴스",
+      "category": "energy",
+      "summary": [
+        "E1, 12월 국내 LPG 공급가 동결 결정함",
+        "LPG 가격 안정세, 에너지 요금 동향 모니터링 지속 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "나유경 진주시의원, LPG 저장용기 안전검사비 지원 조례안 심사 앞둬",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JbExTSnFMQndqV0dCRzl4aEd5WUd5M3E1NGwtd1FPdGxvaV9mU0JyTWhMZXNKRjFKaEx0S2J4c1lMc1dmNHVpNExTQXREc1pUX3pXTk9XcXhVYWVVVjU3RmRjd3FXa1htUEtJMWpjZGRkUQ?oc=5",
+      "date": "2026-11-30",
+      "source": "진주인터넷뉴스",
+      "category": "local",
+      "summary": [
+        "나유경 진주시의원, LPG 저장용기 안전검사비 지원 조례안 심사 앞둠",
+        "지자체 에너지 안전비용 지원 확대, 공공 요금·청구 연계 참고함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "하노이시, LPG 사업장 점검 강화.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFpJeVJpU1YwRGdpUk05TTlwUzc4U1hEaktiN2duc2E1NnlnNkxLSUdZV2RSZlVsT0c3ZkpQb3RrMGJ6ejhJZWthdFMxd2g4bTAtZWpwSVQ0Qm9yQWpfUUcwS3BQX2hBREdtLURzV2ZKcFRmQ2wybDg0TEtOMW1QUGk5UTVyWkhl?oc=5",
+      "date": "2026-11-30",
+      "source": "Vietnam.vn",
+      "category": "energy",
+      "summary": [
+        "하노이시, LPG 사업장 안전점검 강화 추진함",
+        "해외 가스 안전관리 강화 동향, 국내 안전정책 비교 참고 가능함"
+      ],
+      "ai": true
+    },
+    {
       "title": "한전, 에너지 공기업 최초 ‘굿 인플루언서 어워즈’ 수상",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2hWdHBtWUdwZ25Zamx5RzJ5NVJTOWg4N2hSMHBrT2FZMzlUQXZmbFhid3pSeFF0UG1yMVRmbHg0WG53SmZmUDNmMS1RdVp6a0FlV0pGXzFfeEZ5VFpWWWxtOUNqQUJfX3RzR3EzUFBSTGtDaFYxQ2FFRTJqRGxnM2ZjTVbSAZgBQVVfeXFMTXYtOTVlamJ3SnhWR1MyNUZDcFRhY1pNOGtTSXNCZjJLMHFERXQxVHRHWXhray1lSjhhTTNzWVFFQm5GUEtfV1Nnd1lzV194VE1ab3M0cjdvVmpPNVlmeVBqUzE0RGMyZzRiREZCUWxCS0JFR2YtRWgtNlIwT2MxZG1ROE54cGdURVNla0N0b2FwUmRkNnRfRkc?oc=5",
       "date": "2026-11-29",
@@ -3685,162 +3841,6 @@
       "summary": [
         "청주시, 에너지 절약 세대에 탄소중립포인트 지급 추진함",
         "에너지 절감 연계 청구서 정보 제공 등 지자체 협업 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[군산시] 공공부문 탄소중립 실천 위한 에너지지킴이 교육",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2RmRPakFnMnQwMkR5cnU2T05UTXkxS21Vd0NpM0F1eWQxc242T2dtMHRmN1ZLMWxJdmhXLWZYaXhlYklUQ0ZTOEJ0X1RxZTBJNXo4ZW9Tbjh6WFZyVlpZbHBfbGhLaFlNakE?oc=5",
-      "date": "2026-11-28",
-      "source": "투데이안",
-      "category": "local",
-      "summary": [
-        "군산시, 공공부문 탄소중립 위한 에너지지킴이 교육 실시함",
-        "공공 에너지관리 수요 확대로 지자체 빌링 사업 접점 모색 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "전남광주특별시, 출범 후 첫 조직개편 확정…10월 7일 가동",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQamplMzBGZjBlZEoyN0N2OEJ6NWszcTcxeDQ0dFZaX3cxYUNQM1UzaUk2MWp5dHJkUkdGVzk5WW9EVER5WnhNbFpsYjZkWEhxSDNJMjFOVnRPQXo5V29YazB3bzBxVGdmcEE5SlRraHZkbE5MQ0RoUFBXejd2bGZUR1EyODk0eDdONWMtOHJqT0dhWDhTMXhDYjhjd1dFcTVPTnh2TUdLV25Ub0d2N3BfbnFrb21VaU43ajRYRXNCVU54MmJzcU5ja2dOZXpsQU5yZnR6QWpiX1IxWEtkVDhrR3JEYTZaeXVNbnd1R3VoLWlBMER6YW5hYWJXc0YxaFdwaFAtc2JEQlFsbWp2WVFTOXUyVkhPaW8tNXVmS3ZGcC1ZM21KNC1wa2s4czRZdWJlWXJnWnZrOURPRTYtVDhfaVdKSF9iQWFlYTFBbHkxTDJDZGFwaTdILWhCWHFOdEZWOTItLQ?oc=5",
-      "date": "2026-11-28",
-      "source": "순천독립신문",
-      "category": "local",
-      "summary": [
-        "전남광주특별시 출범 후 첫 조직개편 확정, 10월 7일 가동 예정",
-        "신설 광역 조직 담당부서 재편에 따른 영업 연락망 갱신 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "‘LPG 텃밭’ 택시마저 전기차로…좁아지는 LPG 충전소 입지",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zTi1mZUN5TDkyRnpHRXc1VU9Db0FPWlBvUS1nTGswbU9uM0ZTUXItQ19ZVnF3V3lVckJhTUdzVmI1SXAwTnBLQlA5ZG90ZTVCd3Nvek50MEFOT3k1bDdqV1BsVQ?oc=5",
-      "date": "2026-11-28",
-      "source": "쿠키뉴스",
-      "category": "energy",
-      "summary": [
-        "택시마저 전기차 전환 가속되며 LPG 충전소 입지 축소됨",
-        "에너지원 전환 흐름으로 전기요금 고지 수요 증가 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "청주시, 에너지 절약 세대 탄소중립포인트 지급",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xYmpZYS1OSHlwQzB6YmJMdGdyQXNBcDQ2SnZPQkhYbUNhVGt5WFBKTm5pOVVjUGhnMmhqYUs5bXlFQk9vUTNVRkg0NVhQZTZfakw4TXZQNFNCcWc?oc=5",
-      "date": "2026-11-28",
-      "source": "KBS 뉴스",
-      "category": "local",
-      "summary": [
-        "청주시, 에너지 절약 세대에 탄소중립포인트 지급함",
-        "에너지 절약 인센티브 확산, 전자고지·절약 연계 서비스 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "가스공사, 수도권·충청권 도시가스사 10곳과 천연가스 매매계약",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1NENLWjZfU0lQLWJHZEVxclJKSEQydFdIblZ0NFlrLXlHZ21mR0ZpQVIwbTB1SkZycFdVRnVtUnJDTWVPTXFLdnVrOHdoN1hoY0hiTUJOVk4wcml2OUE?oc=5",
-      "date": "2026-11-27",
-      "source": "기후에너지데이터뱅크",
-      "category": "energy",
-      "summary": [
-        "가스공사, 수도권·충청권 도시가스사 10곳과 천연가스 매매계약 체결함",
-        "도시가스 원료 장기공급 구조, 가스 빌링 안정성에 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "가스공사, 수도권·충청권 10개 도시가스사와 15년 공급계약",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWGhLU0pVYVBPdHFqdE5EckdzXy1tM196TnFoYjB1ZjAwYTZqeDhabWRZZk5wRDYyWVVIZVFRSmlPQWxEM2U2VldsWjdYODh5NEE2NjNuSjdMR3paaHZtNmdTakJQX2w1VVJJVU1lR0XSAXBBVV95cUxPZVhoS1NKVWFQT3RxanRORHJHc18tbTNfek5xaGIwdWYwMGE2ang4Wm1kWWZOcEQ2MllVSGVRUUppT0FsRDNlNlZXbFo3WDg4eTRBNjYzbko3TEd6Wmh2bTZnU2pCUF9sNVVSSVVNZUdF?oc=5",
-      "date": "2026-11-27",
-      "source": "전기신문",
-      "category": "energy",
-      "summary": [
-        "가스공사, 수도권·충청권 10개 도시가스사와 15년 장기공급계약 체결함",
-        "장기 공급 기반, 지역 도시가스 요금청구 안정성 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "가스公, 10개 도시가스사와 천연가스 매매계약 체결",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83dU5DcWViczBxaloxaTdKQUU5Q0diT2UzbUFuYVVsbDZtV3NhSFQxcHRIeGZXY2t4YnZGWWRhdlJQODZ4T2Y1UlF0dDJ0RFkxSWJJd0JHTVdoVEVjVzU4NzVVZjA?oc=5",
-      "date": "2026-11-27",
-      "source": "기후에너지경제",
-      "category": "energy",
-      "summary": [
-        "가스공사, 10개 도시가스사와 천연가스 매매계약 체결함",
-        "도시가스 공급망 확대, 에너지 빌링 수요 동향 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "가스공사, 도시가스 10개사와 1억7천만 톤 공급계약…수도권·충청권 에너지 안보 강화",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxMk1qTUFZVXdlMFdoVjBuaUxtZmFfWFcxdU51Ulg4YnlLcUlNUHVyUk5pb3hhSWFCaVJwLWRjZkdyWnFfT1BFNFo4TGlXSmxpS3BFSGctM00yMGNJNXJwcWlhYTFHTU56aFVOREF6QlhrQQ?oc=5",
-      "date": "2026-11-27",
-      "source": "에너지데일리",
-      "category": "energy",
-      "summary": [
-        "가스공사, 도시가스 10개사와 1억7천만톤 공급계약 체결함",
-        "수도권·충청권 에너지 안보 강화, 가스요금 공급 기반 확대 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전, 뱀 이동 경로 분석해 정전 막는다",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmSVRhT1pnd0kwMmRvQVdXY1RHYXhYUjBqNjdhaTZCWVBFUWJwMU5hTjREUmRpYUtfYjFmcWNpT0FtUTY2MG9Qc1c5Y1plUzNWVWVXMGQ5MGhidEtpOUx4NUhvZGY?oc=5",
-      "date": "2026-11-27",
-      "source": "매일일보",
-      "category": "energy",
-      "summary": [
-        "한전, 뱀 이동경로 분석해 정전 예방 추진함",
-        "안정적 전력공급 노력, 요금청구 신뢰도 유지 측면 긍정적임"
-      ],
-      "ai": true
-    },
-    {
-      "title": "“정권 따라 뒤집히는 에너지 정책…‘상설 국가에너지위원회’ 법제화 필요”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbzhLcHI3enE1MXVMMHlOZi1xbjlwbTV1M3lMak1MMmdQUVJGTHhNV20yT2VpN2doQVd5VFVscGU2djB0alFEM1c5RE5lbVN1WjdEQkw0amp6TGpMLVoxbVdUd2duRWJxYkZGadIBcEFVX3lxTFBhc21vV3NnMkdkM0lDbWJFY05mZHZCaWtWOUpLQ1Mxd0QwY3F4WHlrNWRSZWhqUmJCRUY4R1lRYWRRSDdrTGstUW9KY08wcU5IVlVCWmRRRndrSHQ1Q0MzZEZnMWUwRHNqSVdlbEEyd0E?oc=5",
-      "date": "2026-11-27",
-      "source": "에너지플랫폼뉴스",
-      "category": "energy",
-      "summary": [
-        "정권 따라 뒤집히는 에너지 정책, 상설 국가에너지위 법제화 필요 주장 제기됨",
-        "에너지 정책 지속성 논의, 전력·요금 제도 불확실성 주시 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KPS, 지속가능경영 두각…KSI 1위·최고경영자상",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55akswTTZ5YlBUZ1BSdWNtY3BleWdhVVYwYWMwZkpsQlZHejYycHBDcmhyNGNzM1ZZblgzZXp5RzZHMTdyTXM2VGJHejVkWmE5UmliRlA5VzJiMFdBMjNqTjF0SUoxdkxNaDB5WdIBcEFVX3lxTE1pVFF3Uks1NVNoN1JQaEI1bWs3d0VmSjg1am1vWXFvcFpuMC1nWkZFYUI5N09ZQURZMnBiWC1iWEFvU1RYR3U3eXhJMzZLcXdHMXVfcmM4V3hxXzFjS3BRTG5aajFqcGVmZV9NdU1INzQ?oc=5",
-      "date": "2026-11-27",
-      "source": "전기신문",
-      "category": "energy",
-      "summary": [
-        "한전KPS, 지속가능경영 KSI 1위 및 최고경영자상 수상함",
-        "전력 그룹사 ESG 성과, 공공 협력사업 신뢰도 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "가스公, 10개 도시가스사와 천연가스 매매계약 체결",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmxTRmxLWXQ5elk0OVVHMmZROGRfV0RVNkJQS2dLRlpPXzVYM1c2c1hVdmFPdzBZcjJEWUlZcUFxcURNUDFkeHVQaGJ0R2E1SlcwSGdrV0xkREFhWXo1cFQ2N3VobTZfNUYxYXluNVo5alloYll5MmVuUjNfNFhFazE3UnPSAZgBQVVfeXFMT25wMWJtdndLR1dULXlPR1NKUURxZVAzMktTTWFDRXd3SjF6VTV3NGFOQjFHUmI5Q1BNLWFJNUFKbVV0ODYzVURHN0tRbzFxelU1WnZKU1ZvRG8yRGlubE1vUTkxRGl3UVdJbkxvWjV2bDhZZS1kbm01aHd2czBzUmRKUzBzRFo2SGJmU2NkRzN3d1hxWEpWUm8?oc=5",
-      "date": "2026-11-27",
-      "source": "Chosunbiz",
-      "category": "energy",
-      "summary": [
-        "가스공사, 10개 도시가스사와 천연가스 매매계약 체결함",
-        "도시가스 공급 기반 확대, 가스 전자청구 수요 동향 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전–국립생태원, 안정적 전력공급과 멸종위기종 보호 힘 모은다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YbW1DVnFHZTVEQWFWVmRGSmVRbXF1OUdNQVV5YXlmODRRUWFqTGtrMHhERDMxZm02NF9fdTZyUXBqNHV0Zkh6YVRDMWFQREJRMmV3MjJsZFdtdG9rNGhTdmVuelc5ZXN6TGZ2YmlBTDdQdw?oc=5",
-      "date": "2026-11-27",
-      "source": "에너지데일리",
-      "category": "energy",
-      "summary": [
-        "한전·국립생태원, 안정적 전력공급과 멸종위기종 보호 협력함",
-        "전력 설비 운영 개선, 공급 안정성 측면 긍정적 동향임"
       ],
       "ai": true
     }
