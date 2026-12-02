@@ -205,6 +205,7 @@ function toRecord(it, kind, cat) {
     url: it.bidNtceDtlUrl || it.bidNtceUrl || '',
     charge: it.ntceInsttOfclNm || '',                  // 공고 담당자
     chargeTel: it.ntceInsttOfclTelNo || '',
+    chargeEmail: (it.ntceInsttOfclEmailAdrs || it.dminsttOfclEmailAdrs || '').trim(), // 담당자 이메일(공사·물품은 대부분 채워짐, 용역은 비어옴)
   };
 }
 
