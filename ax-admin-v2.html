@@ -11807,7 +11807,8 @@ window.rdMail = function(key){
       }).join('') : '<div style="font-size:12px;color:#94A3B8">근거가 될 이력·기사가 없어 포인트를 만들지 못했습니다.</div>') +
     '</div>' +
 
-    '<div><div class="rd-sec-t"><i class="ti ti-mail"></i> 수신자</div>' +
+    '<div><div class="rd-sec-t" style="display:flex;align-items:center;justify-content:space-between;gap:8px"><span><i class="ti ti-mail"></i> 수신자</span>' +
+      '<button class="rd-btn st" style="padding:4px 10px;font-size:11px;flex:0 0 auto" onclick="rdCopyTo()" title="체크된 받는사람 이메일을 복사 → 메일창 받는사람(To)에 붙여넣기"><i class="ti ti-copy"></i> 받는사람 복사</button></div>' +
       (mails.length ? mails.map(function(m,i){
         return '<label style="display:inline-flex;gap:6px;align-items:center;font-size:12px;margin:0 10px 6px 0">' +
           '<input type="checkbox" class="rd-to" data-e="' + esc(m.email) + '" checked>' +
@@ -11815,17 +11816,17 @@ window.rdMail = function(key){
       }).join('') : '<div style="font-size:12px;color:#DC2626">시트에 등록된 담당자 이메일이 없습니다. 수신자를 직접 입력해 발송해 주세요.</div>') +
     '</div>' +
 
-    '<div><div class="rd-sec-t"><i class="ti ti-pencil"></i> 메일 제목</div>' +
+    '<div><div class="rd-sec-t" style="display:flex;align-items:center;justify-content:space-between;gap:8px"><span><i class="ti ti-pencil"></i> 메일 제목</span>' +
+      '<button class="rd-btn st" style="padding:4px 10px;font-size:11px;flex:0 0 auto" onclick="rdCopySubj()" title="제목을 복사 → 메일창 제목에 붙여넣기"><i class="ti ti-copy"></i> 제목 복사</button></div>' +
       '<input id="rd-mail-subj" style="width:100%;border:1px solid var(--g200);border-radius:8px;padding:8px 10px;font-size:12.5px;font-family:inherit"></div>' +
 
-    '<div><div class="rd-sec-t"><i class="ti ti-notes"></i> 본문 (수정 가능)</div>' +
+    '<div><div class="rd-sec-t" style="display:flex;align-items:center;justify-content:space-between;gap:8px"><span><i class="ti ti-notes"></i> 본문 (수정 가능)</span>' +
+      '<button class="rd-btn go" style="padding:4px 10px;font-size:11px;flex:0 0 auto" onclick="rdMailCopyHtml()" title="아이콘 이미지가 들어간 서식 본문 복사 → 메일 본문에 붙여넣기"><i class="ti ti-photo"></i> 본문 복사(아이콘)</button></div>' +
       '<textarea id="rd-mail-body" rows="18" style="width:100%;border:1px solid var(--g200);border-radius:9px;padding:11px 12px;font-size:12.5px;line-height:1.75;font-family:inherit;resize:vertical"></textarea></div>' +
 
-    '<div style="font-size:11px;color:#475569;background:#F8FAFC;border:1px solid #E7EDF5;border-radius:8px;padding:7px 10px;margin:2px 0 6px;line-height:1.7">' +
-      '<b>발송 순서</b> &nbsp;① <b>받는사람 복사</b> → 메일창 받는사람(To)에 붙여넣기 &nbsp;·&nbsp; ② <b>HTML 본문 복사</b> → 본문에 붙여넣기 &nbsp;·&nbsp; ③ 발송 후 <b>발송 체크</b></div>' +
+    '<div style="font-size:11px;color:#475569;background:#F8FAFC;border:1px solid #E7EDF5;border-radius:8px;padding:7px 10px;margin:8px 0 6px;line-height:1.7">' +
+      '<b>발송 순서</b> &nbsp;① 수신자 옆 <b>받는사람 복사</b> → To 붙여넣기 &nbsp;·&nbsp; ② 제목 옆 <b>제목 복사</b> → 제목 붙여넣기 &nbsp;·&nbsp; ③ 본문 옆 <b>본문 복사(아이콘)</b> → 본문 붙여넣기 &nbsp;·&nbsp; ④ 발송 후 아래 <b>발송 체크</b></div>' +
     '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
-      '<button class="rd-btn st" onclick="rdCopyTo()" title="체크된 받는사람 이메일을 복사합니다. 메일 작성창 받는사람(To)에 붙여넣으세요."><i class="ti ti-user-check"></i> 받는사람 복사</button>' +
-      '<button class="rd-btn go" onclick="rdMailCopyHtml()" title="아이콘 이미지가 들어간 서식 본문을 복사합니다. Gmail·Outlook 작성창에 붙여넣으면 아이콘이 그대로 보입니다."><i class="ti ti-photo"></i> HTML 본문 복사(아이콘)</button>' +
       '<button class="rd-btn st" id="rd-sent-btn" onclick="rdMarkSent(\'' + esc(key) + '\')" title="담당자가 직접 메일을 발송한 뒤 체크하세요. 체크하면 발송일(YY.MM.DD)이 기록되고 영업이력으로 남습니다." style="' + (rdSentState(key) ? 'background:#ECFDF5;border-color:#6EE7B7;color:#047857' : '') + '">' + rdSentBtnHtml(key) + '</button>' +
       '<button class="rd-btn st" onclick="rdMailAi(\'' + esc(key) + '\')"><i class="ti ti-sparkles"></i> AI로 다듬기</button>' +
       '<button class="rd-btn st" onclick="rdScript(\'' + esc(key) + '\')"><i class="ti ti-phone"></i> 회신 후 응대</button>' +
@@ -11910,6 +11911,17 @@ window.rdCopyTo = function(){
   var ok = function(){ if (msg) { msg.innerHTML = '✅ 받는사람 ' + tos.length + '명을 복사했습니다. 메일 작성창 <b>받는사람(To)</b>에 붙여넣으세요.<br><span style="color:#64748B;font-size:11px">' + esc(txt) + '</span>'; msg.style.color = '#059669'; } };
   var ng = function(){ if (msg) { msg.innerHTML = '복사가 안 됩니다. 아래 주소를 직접 복사해 주세요:<br><b>' + esc(txt) + '</b>'; msg.style.color = '#DC2626'; } };
   try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(txt).then(ok, ng); } else { ng(); } } catch(e){ ng(); }
+};
+
+// ✏ 제목 복사 — 제목 입력칸 값을 복사(메일 작성창 제목에 붙여넣기용).
+window.rdCopySubj = function(){
+  var el = document.getElementById('rd-mail-subj');
+  var msg = document.getElementById('rd-mail-msg');
+  var v = el ? el.value : '';
+  if (!v) { if (msg) { msg.innerHTML = '복사할 제목이 없습니다.'; msg.style.color = '#DC2626'; } return; }
+  var ok = function(){ if (msg) { msg.innerHTML = '✅ 제목을 복사했습니다. 메일 작성창 <b>제목</b>에 붙여넣으세요.'; msg.style.color = '#059669'; } };
+  var ng = function(){ if (msg) { msg.innerHTML = '복사가 안 됩니다. 제목칸을 직접 선택해 복사해 주세요.'; msg.style.color = '#DC2626'; } };
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(v).then(ok, ng); } else { ng(); } } catch(e){ ng(); }
 };
 
 // 🖼 HTML 본문 복사 — 이모지 서비스 목록을 아이콘 이미지로 바꾼 서식(HTML) 본문을 클립보드에 복사.
