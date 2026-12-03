@@ -36,9 +36,16 @@ const LOGIN_LOG_EXEC =
 //   (공개 공공데이터 — hr_archive.json과 동일 취지)
 const PUBLIC_PATHS = new Set(['/hr_archive.json', '/g2b_archive.json', '/p']);
 
+// 공개 접두어(디렉터리 단위). 여기서 시작하는 경로는 로그인 없이 서빙한다.
+// /mail-icons/: 선제 제안 메일 본문에 들어가는 서비스 안내 아이콘 이미지.
+//   외부 수신자의 메일 클라이언트(예: Gmail 이미지 프록시)가 로그인 없이 불러와야 표시된다.
+//   (민감정보 아님 — 일반 서비스 소개 아이콘. hr_archive.json과 동일 취지)
+const PUBLIC_PREFIXES = ['/mail-icons/'];
+
 // 요청 경로가 공개 대상인지 판정(.html 유무·후행 슬래시 차이를 흡수).
 function isPublicPath(pathname) {
   let p = (pathname || '').replace(/\/+$/, '') || '/';
+  if (PUBLIC_PREFIXES.some(function (pre) { return (pathname || '').startsWith(pre); })) return true;
   if (PUBLIC_PATHS.has(p)) return true;
   if (PUBLIC_PATHS.has(p + '.html')) return true;
   if (p.endsWith('.html') && PUBLIC_PATHS.has(p.slice(0, -5))) return true;
