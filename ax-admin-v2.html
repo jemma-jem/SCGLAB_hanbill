@@ -11774,15 +11774,7 @@ window.rdMail = function(key){
     // 🧩 제공 서비스 아이콘 라인업(AX 보고서 스타일) — 메일 본문 텍스트와 별개의 시각 안내
     '<div style="margin-top:12px">' +
       '<div class="rd-sec-t"><i class="ti ti-apps"></i> 저희가 지자체에 제공하고 있는 것</div>' +
-      '<div class="rd-svc" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:2px">' +
-        ['ti-file-invoice|전기요금|전자청구 대행','ti-bulb|도로조명|관리시스템','ti-plant-2|시설물 관리|수목·빗물','ti-building|건물에너지|관리'].map(function(c){
-          var p=c.split('|');
-          return '<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px;background:#F0F7FF;border:1px solid #D0D7E2;border-radius:11px;padding:13px 8px">' +
-            '<div style="width:40px;height:40px;border-radius:11px;background:#EAF2FB;display:flex;align-items:center;justify-content:center;color:#004098;font-size:21px"><i class="ti '+p[0]+'"></i></div>' +
-            '<div style="font-size:11.5px;font-weight:700;color:#1A2740;line-height:1.35;word-break:keep-all">'+p[1]+'<br>'+p[2]+'</div>' +
-          '</div>';
-        }).join('') +
-      '</div>' +
+      '<img src="mail-icons/ranger-services.png" alt="전기요금 전자청구 대행 · 도로조명 관리시스템 · 시설물 관리(수목·빗물) · 건물 에너지관리" style="width:100%;max-width:560px;display:block;margin:4px auto 0;border:1px solid #E7EDF5;border-radius:11px">' +
     '</div>' +
 
     '<div class="rd-note">아래 <strong>영업 포인트</strong>는 고객관리리스트 이력과 최근 지역 기사에서 <strong>근거가 확인된 것만</strong> 뽑았습니다. ' +
@@ -11837,6 +11829,7 @@ window.rdMail = function(key){
 
     '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
       '<button class="rd-btn st" onclick="rdMailCopy()"><i class="ti ti-copy"></i> 본문 복사</button>' +
+      '<button class="rd-btn st" onclick="rdMailCopyHtml()" title="아이콘 이미지가 들어간 서식 본문을 복사합니다. Gmail·Outlook 작성창에 붙여넣으면 아이콘이 그대로 보입니다."><i class="ti ti-photo"></i> HTML 본문 복사(아이콘)</button>' +
       '<button class="rd-btn go" onclick="rdMailOpen(\'' + esc(key) + '\')"><i class="ti ti-mail-forward"></i> 메일앱 열기</button>' +
       '<button class="rd-btn st" onclick="rdMarkSent(\'' + esc(key) + '\')" title="담당자가 직접 발송한 뒤 눌러 영업이력으로 기록합니다"><i class="ti ti-checkbox"></i> 발송함</button>' +
       '<button class="rd-btn st" onclick="rdMailAi(\'' + esc(key) + '\')"><i class="ti ti-sparkles"></i> AI로 다듬기</button>' +
@@ -11902,6 +11895,9 @@ window.rdMailBuild = function(key){
 '짧게 통화하거나 한번 찾아뵙고 설명드릴 수 있으면 좋겠습니다.\n' +
 '편하신 때로 회신 주시면 일정 맞춰 찾아뵙겠습니다.\n' +
 '\n' +
+'혹시 담당 업무가 바뀌셨다면, 번거로우시겠지만 이 메일을 지금 담당하시는 분께 전달해 주시면 고맙겠습니다.\n' +
+'새로 맡으신 분이 궁금한 점을 저희에게 편히 물어보실 수 있습니다.\n' +
+'\n' +
 '감사합니다.\n' +
 '\n' +
 'SCG랩 영업기획팀' + (g.owner ? ' ' + g.owner : '') + ' 드림\n' +
@@ -11919,6 +11915,36 @@ window.rdMailCopy = function(){
   }).catch(function(){
     if (msg) { msg.textContent = '복사에 실패했습니다. 본문을 직접 선택해 복사해 주세요.'; msg.style.color = '#DC2626'; }
   });
+};
+
+// 🖼 HTML 본문 복사 — 이모지 서비스 목록을 아이콘 이미지로 바꾼 서식(HTML) 본문을 클립보드에 복사.
+//   Gmail·Outlook 작성창에 붙여넣으면 네이비 아이콘 이미지가 그대로 들어간다(mailto는 이미지 불가라 이모지 텍스트로만 전달).
+window.rdMailCopyHtml = function(){
+  var body = document.getElementById('rd-mail-body').value;
+  var msg = document.getElementById('rd-mail-msg');
+  var IMG = 'https://scglab-hanbill.pages.dev/mail-icons/ranger-services.png';
+  var escH = function(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); };
+  // 이모지 서비스 목록 블록(제목 줄 ~ 마지막 설명 줄) → 아이콘 이미지 한 장으로 치환
+  var reSvc = /저희가 지자체에 제공하고 있는 서비스입니다\.[\s\S]*?공공건물 전기 사용량 분석·절감 실적 리포팅/;
+  var SENT = '\u0001SVCIMG\u0001';
+  var txt = body.replace(reSvc, '저희가 지자체에 제공하고 있는 서비스입니다.\n' + SENT);
+  var html = escH(txt)
+    .replace(SENT, '<img src="' + IMG + '" alt="전기요금 전자청구 대행 · 도로조명 관리시스템 · 시설물 관리(수목·빗물) · 건물 에너지관리" style="width:100%;max-width:560px;display:block;margin:8px 0;border:1px solid #E7EDF5;border-radius:11px">')
+    .replace(/\n/g, '<br>');
+  html = '<div style="font-family:\'맑은 고딕\',Malgun Gothic,sans-serif;font-size:14px;line-height:1.75;color:#1A2740">' + html + '</div>';
+  // 클립보드에는 HTML과 텍스트를 함께 넣어, HTML 미지원 작성창에선 이모지 텍스트로 떨어지게 한다.
+  var txtPlain = body;
+  var ok = function(){ if(msg){ msg.innerHTML = '✅ 아이콘 이미지가 들어간 HTML 본문을 복사했습니다. Gmail·Outlook 작성창에 붙여넣으면 아이콘이 그대로 보입니다.'; msg.style.color = '#059669'; } };
+  var ng = function(){ if(msg){ msg.innerHTML = 'HTML 복사가 안 됩니다. <b>[본문 복사]</b>(텍스트) 또는 <b>[메일앱 열기]</b>를 이용해 주세요.'; msg.style.color = '#DC2626'; } };
+  try {
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      var item = new ClipboardItem({
+        'text/html': new Blob([html], {type:'text/html'}),
+        'text/plain': new Blob([txtPlain], {type:'text/plain'})
+      });
+      navigator.clipboard.write([item]).then(ok, ng);
+    } else { ng(); }
+  } catch(e){ ng(); }
 };
 
 window.rdMailOpen = function(key){
