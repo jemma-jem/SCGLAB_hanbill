@@ -11821,7 +11821,10 @@ window.rdMail = function(key){
     '<div><div class="rd-sec-t"><i class="ti ti-notes"></i> 본문 (수정 가능)</div>' +
       '<textarea id="rd-mail-body" rows="18" style="width:100%;border:1px solid var(--g200);border-radius:9px;padding:11px 12px;font-size:12.5px;line-height:1.75;font-family:inherit;resize:vertical"></textarea></div>' +
 
+    '<div style="font-size:11px;color:#475569;background:#F8FAFC;border:1px solid #E7EDF5;border-radius:8px;padding:7px 10px;margin:2px 0 6px;line-height:1.7">' +
+      '<b>발송 순서</b> &nbsp;① <b>받는사람 복사</b> → 메일창 받는사람(To)에 붙여넣기 &nbsp;·&nbsp; ② <b>HTML 본문 복사</b> → 본문에 붙여넣기 &nbsp;·&nbsp; ③ 발송 후 <b>발송 체크</b></div>' +
     '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
+      '<button class="rd-btn st" onclick="rdCopyTo()" title="체크된 받는사람 이메일을 복사합니다. 메일 작성창 받는사람(To)에 붙여넣으세요."><i class="ti ti-user-check"></i> 받는사람 복사</button>' +
       '<button class="rd-btn go" onclick="rdMailCopyHtml()" title="아이콘 이미지가 들어간 서식 본문을 복사합니다. Gmail·Outlook 작성창에 붙여넣으면 아이콘이 그대로 보입니다."><i class="ti ti-photo"></i> HTML 본문 복사(아이콘)</button>' +
       '<button class="rd-btn st" id="rd-sent-btn" onclick="rdMarkSent(\'' + esc(key) + '\')" title="담당자가 직접 메일을 발송한 뒤 체크하세요. 체크하면 발송일(YY.MM.DD)이 기록되고 영업이력으로 남습니다." style="' + (rdSentState(key) ? 'background:#ECFDF5;border-color:#6EE7B7;color:#047857' : '') + '">' + rdSentBtnHtml(key) + '</button>' +
       '<button class="rd-btn st" onclick="rdMailAi(\'' + esc(key) + '\')"><i class="ti ti-sparkles"></i> AI로 다듬기</button>' +
@@ -11894,6 +11897,19 @@ window.rdMailCopy = function(){
   }).catch(function(){
     if (msg) { msg.textContent = '복사에 실패했습니다. 본문을 직접 선택해 복사해 주세요.'; msg.style.color = '#DC2626'; }
   });
+};
+
+// 👤 받는사람 복사 — 체크된 수신자 이메일을 쉼표로 묶어 복사(메일 작성창 To에 붙여넣기용).
+//   HTML 본문 복사는 본문만 넣으므로 받는사람은 이 버튼으로 따로 복사한다.
+window.rdCopyTo = function(){
+  var tos = [].slice.call(document.querySelectorAll('.rd-to:checked')).map(function(el){ return el.dataset.e; });
+  var msg = document.getElementById('rd-mail-msg');
+  if (!tos.length) { if (msg) { msg.innerHTML = '받는사람으로 체크된 이메일이 없습니다. 위 <b>수신자</b>에서 체크해 주세요.'; msg.style.color = '#DC2626'; } return; }
+  var txt = tos.join(', ');
+  var esc = function(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); };
+  var ok = function(){ if (msg) { msg.innerHTML = '✅ 받는사람 ' + tos.length + '명을 복사했습니다. 메일 작성창 <b>받는사람(To)</b>에 붙여넣으세요.<br><span style="color:#64748B;font-size:11px">' + esc(txt) + '</span>'; msg.style.color = '#059669'; } };
+  var ng = function(){ if (msg) { msg.innerHTML = '복사가 안 됩니다. 아래 주소를 직접 복사해 주세요:<br><b>' + esc(txt) + '</b>'; msg.style.color = '#DC2626'; } };
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(txt).then(ok, ng); } else { ng(); } } catch(e){ ng(); }
 };
 
 // 🖼 HTML 본문 복사 — 이모지 서비스 목록을 아이콘 이미지로 바꾼 서식(HTML) 본문을 클립보드에 복사.
