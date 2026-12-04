@@ -1,13 +1,115 @@
 {
-  "updated_at": "2026-12-02T21:24:19.466Z",
+  "updated_at": "2026-12-04T00:58:13.155Z",
   "sources": [
     "시정일보 RSS(피플/전체)",
     "지역지 직접 RSS(동부뉴스·투데이군산·당진신문·영남투데이·수원일보·금강일보·디트뉴스·전북중앙·남도일보·광주드림·경북일보·울산제일일보·제주의소리·세종의소리)",
     "구글 뉴스 RSS",
     "기사 본문 보강"
   ],
-  "count": 465,
+  "count": 476,
   "records": [
+    {
+      "date": "2026-12-03",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093101",
+      "source": "경북일보",
+      "title": "창립 32년 구미불교거사림회 새 출발… 제17대 이상원 회장 취임",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95bk5HTkExanhkZXdtV3VpdFJXQ2dJdVdFWTlreWpIOXNtNWlwSHhiX0ljMkpVV1VGVVFISFBGV2ZJaEp2YUhpSlNIS29iWkRmLUluM0FlMktiWkJsaEZhNGNZbDNUWFNnTjNB?oc=5",
+      "source": "CNB뉴스",
+      "title": "SK그룹, 조직 개편-임원 인사 단행...‘SK 3세’ 최윤정 부문장 수펙스 합류",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00OFJ0NldFM3d2LWZ5S21NRXZHTVhrU0lDWW4yZWhYQ1dGVDlEUnZiZjYzVzEtMUZldDlCTmNUU0E0T1lyQWlkQ3VMOGhSWFl2VzJnMS1FRV9WalI5NTVRS3pXQjY?oc=5",
+      "source": "서울경제TV",
+      "title": "SK AX, 2027년 조직개편·임원인사 단행…AX 사업 강화",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Gc1JQV1lzc1JZdUNYVjhIa2piNFZMN2sxLWRHSUF4MXJOQ1NDSnlmRXMyRHFGR0RPWUcyRkVvcnVXR3pCZjY2QXltV09EdkFFZy1vUGhmZHlRUURqTlB1WGhoeVRqTlNx?oc=5",
+      "source": "한국NGO신문",
+      "title": "SK하이닉스·SKT, 2027년 조직개편·임원인사 단행···\"리딩 기업 입지 강화\"",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9scjZRbXUxblZ2R1BOVzZsRFJjQlB5Ri1zWEloUlRma2luQk5Tem9fdHRPU21MYUhwa0h5dGs4eVViUmdOaDBjclpQS0szOU1hSGpObDZrbHNZaWdRMGNPUU1FYng?oc=5",
+      "source": "서울경제TV",
+      "title": "SK 최윤정, 수펙스추구협의회 합류…조직 개편·임원 인사 단행",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOTzFmWk92SWhFazY1a0dTUEJxazFHLXRwalctOXVZRWU0aTJDcllEdDNaMDFuYVV0dUpJQTZvTzBqakR1S05tWFJDYWJpVmtQeW1aT1hMTndwVU83amItVWFBWWlOMFnSAWxBVV95cUxOS0paaXAxNWpMTEN1R2NwdzhKV1lYeVN2ZXB2X2pHNEJPVWVac05MUVowNEFVY1RrWkdCZVZ0QmVPUkJDZDhQek94Qk9RNWRoanJUbkhpdWRwSVMtWFd6NVB6N2hFUUhpSzVNdnc?oc=5",
+      "source": "머니투데이",
+      "title": "SK AX, 2027년 조직개편·임원인사 단행…제조 AI 전담 조직 신설",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OUlB3UUZHZkZaZl91S1IxeDNVTVRPS3ZGMnIyRUtXbGpwR2hmNXRpZHhGUmxBS1FGN2dFb3Awd3Q0dTVhNDI5ZmZyX2daNnlfMGhqd0dydTBaYzVTeVMweDhQR3h0aC1GbW9j0gFwQVVfeXFMUDhHMWZvSUxhRVhXaDhKWFhBYlZ3RGg5UW9DVUZSVXlmQ3k4YVhxbWpMdk1nZFB5bDl6NHo3R2tOY2JSdlhEa0tZaHBUT3p2eXB6NFJ1X1VGMFVXRFJzZ1lHNG9hVGdEb3VFeTFhY3ZEbw?oc=5",
+      "source": "머니투데이",
+      "title": "NH농협은행, 부행장 인사 단행…여성 부행장 4명으로",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tc2VZeWt0S01qWldDQzFPLVd2VXBrWDhNbUk4bTU2Zlk1UWFnNFM5NEtKZ0EweFNSTTlmc2pfOXNWS3cwM1NFSU05UXpUOGcwNEpoZ0xQWEVfSTVKN1JnUXFsdUYyTkpzS1JHTG85Mmxodw?oc=5",
+      "source": "디스커버리뉴스(DISCOVERYNEWS)",
+      "title": "농협중앙회·경제지주, 2027년 임원·지역본부장 인사 단행",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03LUxKaklrS1pOcjR0TXpDalZqOFpaeFQ0UXI5TFFPc0h2V0E2Zm5hd0lmTENRUXlrYjloUGo4WVVOZVgzNDhPbnNXNVdNUFJwWkRIb0poc3BTRDE5SXV2NGRzRjRvbzY2U05USnFyQklmODNEYU1GT3lB?oc=5",
+      "source": "로이슈",
+      "title": "SK AX, 2027년 조직개편 및 임원인사 단행",
+      "region": "",
+      "kinds": [],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SQk9STXR0cFFhQV9WOW9jM2F3WGF4VUs4Q1lYZVdULWVEdHN3ZmkwY01yUW4weUY1LXJLUlRZUFN0OHNMaGtvUXpYSS1nU1VMbC02RGdWSGFpN01YWjQ0aG11V1RodEJQNEZyZVE5Ym9rTW_SAXdBVV95cUxNblJiZW5OY3JmQXZuMnExQ2d4czRkMUhjeXYzSENMZ0FPcmIwZkdSbndhWDM0MWJOaFRqTGZDaUdzcVdWWi1tZk9jWENQSTg4MWdPeXNEakNjTk9zeTRqQWZhalNHUGFJS1h3NXVkWDhUQTdYdlZmMA?oc=5",
+      "source": "인사이트코리아",
+      "title": "SK바이오팜, 2027년 조직개편·임원인사 단행…최윤정 전략·AX부문장 승진",
+      "region": "",
+      "kinds": [
+        "승진"
+      ],
+      "people": [],
+      "hit": false
+    },
     {
       "date": "2026-12-02",
       "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197094",
@@ -105,6 +207,18 @@
       "kinds": [
         "승진",
         "정기인사"
+      ],
+      "people": [],
+      "hit": false
+    },
+    {
+      "date": "2026-12-02",
+      "url": "https://news-s.kr/articles/L261203015257a055",
+      "source": "수원일보",
+      "title": "KT, &#x27;상무보&#x27; 승진 사다리 없앤다… 젊은 조직 전환 뒤엔 임원 대량 퇴장",
+      "region": "",
+      "kinds": [
+        "승진"
       ],
       "people": [],
       "hit": false
