@@ -1,9 +1,141 @@
 {
-  "updated_at": "2026-12-04T01:55:33.941Z",
+  "updated_at": "2026-12-05T08:55:41.062Z",
   "source": "Google News RSS",
   "query": "\"전기요금\" OR \"한전\" OR \"전자청구서\" OR \"에너지바우처\" OR \"에너지정책\" OR \"도시가스\" OR \"가로등\" OR \"보안등\" OR \"시설물관리\" OR \"도로조명\" OR \"탄소중립포인트\" OR \"에너지 마일리지\" OR \"종이고지서\" OR \"모바일 고지서\" OR \"건물에너지관리솔루션\" OR \"전자문서중계사업자\" OR \"구좌분리\" OR \"도로과\" OR \"전수표찰\" OR \"에너지 절감 정책\" OR \"우리집 에너지 컨설팅\" OR \"빗물받이 관리 솔루션\" OR \"수목관리솔루션\" OR \"LPG 배관망\" OR \"마을 LPG 배관망\" OR \"LPG 소형저장탱크\" OR \"소형저장탱크\" OR \"LPG 판매사업자\" OR \"LPG 공급사업자\" OR \"액화석유가스 판매\" OR \"LPG 충전소\" OR \"LPG 안전점검\" OR \"LPG 고지서\" OR \"LPG 정산\" OR \"조아테크\" OR \"엔콤\" when:3d || (\"포인트\" OR \"마일리지\" OR \"전수조사\" OR \"탄소중립\" OR \"탄소절감활동\") (\"지자체\" OR \"지방자치\" OR \"지방정부\" OR \"시청\" OR \"도청\" OR \"군청\" OR \"구청\" OR \"한전\" OR \"한국전력\" OR \"전기요금\" OR \"에너지\") when:3d || \"가로등 교체\" OR \"보안등 설치\" OR \"LED 가로등\" OR \"스마트 가로등\" OR \"안심가로등\" OR \"등기구 교체\" OR \"도로조명 정비\" OR \"가로수 정비\" OR \"가로수 전정\" OR \"가지치기\" OR \"수목 병해충\" OR \"조경수 관리\" OR \"가로수 식재\" OR \"수목관리\" OR \"빗물받이 청소\" OR \"우수받이 정비\" OR \"침수 취약지역\" OR \"공공건물 에너지\" OR \"그린리모델링\" OR \"녹색건축물\" OR \"에너지 진단 사업\" when:3d || (\"인사발령\" OR \"정기인사\" OR \"전보 발령\" OR \"과장 전보\" OR \"국장 전보\" OR \"조직개편\") (\"시청\" OR \"군청\" OR \"구청\" OR \"도청\" OR \"지자체\" OR \"시장\" OR \"군수\" OR \"구청장\") when:3d || \"LPG\" (\"요금\" OR \"고지\" OR \"정산\" OR \"청구\" OR \"판매사업자\" OR \"공급사업자\" OR \"충전소\" OR \"배관망\" OR \"소형저장탱크\" OR \"안전점검\" OR \"협회\") when:3d || (\"ISP\" OR \"정보화전략계획\" OR \"정보화전략\" OR \"차세대 시스템\" OR \"차세대 빌링\" OR \"보안사고\" OR \"해킹\" OR \"정보유출\" OR \"개인정보 유출\" OR \"개인정보 유출사고\" OR \"사이버 공격\" OR \"사이버공격\" OR \"랜섬웨어\" OR \"침해사고\" OR \"보안 취약\" OR \"디도스\" OR \"DDoS\") (\"한전\" OR \"한국전력\" OR \"한전KDN\") when:3d",
   "count": 320,
   "articles": [
+    {
+      "title": "[환경부] 탄소중립포인트 2배로 적립해 드려요",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONF9KN19xQkRmT2EwZDdBSFBBZXZJUFpBb1lBU21waUdfWkMweEF3Qk1SZTF1RjFaSE12QzUxYWRoMmFKcE1OY3Q2TGFZTF9UYnVIRjJFVVdaY2hWMk1vbEhmTlRRQzZYR1czVjFaZ09zdExjWWFHR0pyY1hGaTRwWXI1d1ExWWU4U3J6aHhCWWxQdi1taFp2RGpVVnNudE1wa1plZFgzaUwxQ2pDWkhPN20zbDk3OUl3X1ZUeFdTb0xrOFh1SmR5dnVmdXdER1dnZEpYdkFfRlNydDdlSG5VWk5nQW1Md0U?oc=5",
+      "date": "2026-12-05",
+      "source": "국가기후위기대응위원회",
+      "category": "local",
+      "summary": [
+        "환경부, 탄소중립포인트 적립액 2배 확대 시행",
+        "지자체 연계 탄소중립 사업 접점 확대 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전, AI 기반 가상발전소 시장 공략… ‘VPPLive’ 사업화 본격화",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Y05CcnM5Yi1IX3QtdkpWcFo5X3pnNTJJcktqRjZNSUZZeU1RMVY2OVUxQ3hTV3lKcWtTdWVDUWRWTEFERmFOMWR5dWpRVzdtSGhMZXNyaUNNalhaOE00bFAzVjRnNVM5UnhQMklUNmxxZw?oc=5",
+      "date": "2026-12-05",
+      "source": "에너지데일리",
+      "category": "energy",
+      "summary": [
+        "한전, AI 가상발전소 'VPPLive' 사업화 본격 추진",
+        "에너지 분산자원 플랫폼 확산 흐름 주목 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "제18회 도시가스업계 봉사의 날…대륜이엔에스, 취약계층 후원 및 가스안전 지원",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1clFBd3BwQktsTEYtODhTRXJ1SnVqQ240QVJHdTVxUmFDZ1NvR24zX0RzQjV3SlBVRWhodnJSWF9oNHF2NlJQXzJDUUpMWDNQbDNpZUpIRVRIdkEtaEpRQWFISEdnMmPSAWtBVV95cUxOOWpYVEtlYlR5T3Zsc2FQbWhBcUJrTm9lQzVRcDlFU0tPV1JoY1hWbXJKaTBmS2p4UmRvWHVfUmZkSUxQdnk0bkRCLUZPdHUwdmw4Qk1GMTg4dnJwek13SnNzam40RllUcWIxSQ?oc=5",
+      "date": "2026-12-05",
+      "source": "이투뉴스",
+      "category": "energy",
+      "summary": [
+        "대륜이엔에스, 도시가스 봉사의 날 취약계층 후원 및 가스안전 지원",
+        "에너지 공급사 사회공헌·취약계층 연계 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "엑셈, 56억 규모 한전 ‘MDMS 사업’ 수주",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aVoxVFhRN1pmZUlSX29uVGVnU0E1MDZOUGxpXzlDTGkxdHc0alY3RTRFVlBCNHFpM2l3SGUyYXdzLXU0X2E4OFNEcE9CclFfb1VveHFB?oc=5",
+      "date": "2026-12-05",
+      "source": "지디넷코리아",
+      "category": "energy",
+      "summary": [
+        "엑셈, 한전 MDMS 사업 56억 규모 수주",
+        "계량데이터 관리시스템 고도화로 빌링 인프라 변화 주목"
+      ],
+      "ai": true
+    },
+    {
+      "title": "공기업 한전KPS에서 무슨일이? 김홍연 사장 임기 5년 반과 연이은 형사 고발 내막",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3S0tvektrLW5neVZnVi0zVWxJcUpNVmNWUHc1bGkydmFPdWlwRkI1U05kOEdaU2MxZjNwTW5YaTlYOWl5QjFqbmUxekdtSVNXeFNuQTBR?oc=5",
+      "date": "2026-12-05",
+      "source": "뉴스21 통신",
+      "category": "energy",
+      "summary": [
+        "한전KPS 김홍연 사장 장기 임기와 연이은 형사 고발 논란",
+        "전력 그룹사 경영 리스크 관련 일반 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[국방통신 방패]한전KDN, 국방 드론 통신에 검증 암호기술 공급",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Yc1hMV3hRTm5pTmliT1VaeGtiTUhlejhqNnF4RjNPSlk3MGQ5RDNDczZzUEd6VW0tLUx1a0FiQzZGRUpmU3p4TmxRTm1fb21rWHB2X1ZoanYzdnhLaEZfejgzU2ZEWWE3WjUxZmtkVzY?oc=5",
+      "date": "2026-12-05",
+      "source": "전국뉴스",
+      "category": "energy",
+      "summary": [
+        "한전KDN, 국방 드론 통신에 검증 암호기술 공급",
+        "전력 보안기술의 국방 분야 확장 동향 주목"
+      ],
+      "ai": true
+    },
+    {
+      "title": "동절기 난방비 지원 3종…에너지바우처 최대 70만원·도시가스·전기요금 할인",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NU3cwZEhmVEZaTVdEQ1hkUl83U1NpeVJXNkRJdkJ3dldyWmlxaEczekdMMjIxR09LaUxpcFlYRWdIRHp5ZW0zUWNLRjQ?oc=5",
+      "date": "2026-12-05",
+      "source": "한국IT산업뉴스",
+      "category": "energy",
+      "summary": [
+        "동절기 난방비 지원 3종, 에너지바우처 최대 70만원·전기요금 할인",
+        "전기요금 할인·복지 대상 고객 응대 반영 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전KDN, 국방 드론에 국정원 검증 암호모듈 ‘이파워 크립토’ 공급",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90dzJUMUsxSjI1UEtveEJzT2lQaXIyNTRxMUZVVkVSaEVfdFFEem9tal9jd0kxRU9JN19uSEhhYTFQZw?oc=5",
+      "date": "2026-12-05",
+      "source": "브레이크뉴스",
+      "category": "energy",
+      "summary": [
+        "한전KDN, 국방 드론에 국정원 검증 암호모듈 공급",
+        "그룹사 보안사업 확대 등 에너지 IT 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "조폐공사-동서발전, '공공 협업 기반 에너지효율향상 MOU' 체결",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTjFUQ3pHNGk4Zld0QnlaWU1mcFVCYlBFcTNjdDM3LTgwVEVWaXE1QnV1b3J4Q3hZMGx3ZmMtLVJJMGw3SXhtUk9iaV9JUjMzTHJweDBONUhRS0ZJMFptWldjQmc4SHhtZGxvOQ?oc=5",
+      "date": "2026-12-05",
+      "source": "충청뉴스",
+      "category": "energy",
+      "summary": [
+        "조폐공사-동서발전, 공공 협업 에너지효율향상 MOU 체결",
+        "공공기관 간 에너지 협업 모델 확산 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "전남광주교육청-한국에너지공대-기업재생에너지재단, ‘탄소중립 실현’ 업무협약",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRFlOQXpIMTdTVmphQUZSRndWQXRmc0ZzVnAwVFFVMHNsU2NoOFVRRG1tNUJrTzRpeVBQdHlRem1FNVpNRUFnNG1R?oc=5",
+      "date": "2026-12-05",
+      "source": "뉴스N연합",
+      "category": "local",
+      "summary": [
+        "전남광주교육청·에너지공대·재생에너지재단, 탄소중립 업무협약",
+        "교육청 연계 탄소중립 사업 접점 확대 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "WEC 에너지 그룹, 포인트비치 원전 전력구매계약 2050년대까지 연장",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80S19KZDZuSVBNTDdkTjlfdDZPdHR3eWZZOEdOZHEtUGFjc2JoMnBZZ0ZxWWVnVlk0WFFLUmV6Z1VxQlhienFDcGJBVDI1UGx0NzhzQ01PT1lidUpTalV1d0cyTUZpUThrUnh1SzlwWTF0QlE?oc=5",
+      "date": "2026-12-05",
+      "source": "데이터투자",
+      "category": "local",
+      "summary": [
+        "WEC, 포인트비치 원전 전력구매계약 2050년대까지 연장",
+        "해외 장기 전력구매 등 에너지 정책 일반 동향"
+      ],
+      "ai": true
+    },
     {
       "title": "한전, '디지털학습 지원사업' 장학금 수여",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMk1sdXBKRW1xWDVzNV9ONzdjcWJlb01zaEJrQjRIOFhLS3M1akJidHlwTE11dHM0dHRYb043OGN2MWlpVC1YUzU5ZnMwN0dJSnNTMkc1VVhSejRvNVJHUGlhMGU0QWV3U0pZclN6SXVCdw?oc=5",
@@ -325,6 +457,354 @@
       "summary": [
         "전남광주 북구, 금당마을 LPG 배관망 구축으로 난방비 부담 완화함",
         "지자체 에너지복지 사업 확대, 요금 안내·빌링 연계 기회 모색함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전·수자원공사에 7500억원 출자…첨단산업 인프라 투자 부담 커진 공기업",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xN1dBUGJ2MUFaT3RtQXJLYk9iazFEU1l3ZU00dHVJeEg0UHNBcTJVMVdkV0l6RjNvZkFCNlRyVFlvN29SRGVBdEVlc2hrSUhGSl9DZUtJUHpfWjFEaGxINWZFak9Nbkky?oc=5",
+      "date": "2026-12-04",
+      "source": "녹색경제신문",
+      "category": "energy",
+      "summary": [
+        "한전·수자원공사 7500억 출자, 공기업 인프라 투자 부담 확대",
+        "한전 재무부담 가중에 따른 비용효율화 압박 주목"
+      ],
+      "ai": true
+    },
+    {
+      "title": "조환익 전 한전 사장 “향후 5년 전력산업 골든타임…국가 주력산업으로 키워야”",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcjRmYjcwLUN5V2FGaDlrVVMySDlCc29nYWtwQXBPaWJlYkhhUkdFWE56YjZZcWxhdExnbEJDYWswY1VWZVlMLWlFZXJnVVhPbmdQRzJIRHdyYk52emhycHlCaVJSX0p3UUQxZ9IBcEFVX3lxTFA5U190ajlYcDV5TXoxZ2ZGYUVZMUd2Rmg4YVJ3NGZsM2FGSkRNTU9kLTdFS3A1VUwxb3U5bmhFc1F5N1lWcDBVLUY1SFBSY0YzVzBsZjJnTXJVblh0TXNqZHJDUlhyRU5pUDVXM1NKaWo?oc=5",
+      "date": "2026-12-04",
+      "source": "전기신문",
+      "category": "energy",
+      "summary": [
+        "조환익 전 한전 사장, 향후 5년 전력산업 골든타임 강조",
+        "전력산업 육성 정책 방향 참고 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "발전량 예측부터 입찰까지…한전, AI 가상발전소 사업화 나선다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndGo4VlktTVBIWnF5X0V6UnBpS1JvNVllZGpoeUl3b0V0YVhzamg3a3dvd0VOSk9yaW5hV1hJWENlc3RyY2p0VU5Gdm0xekJpeXVsdExuRUR0NEc3WU9zS24xZkhtblJva1RBTNIBcEFVX3lxTFBEU0lMY1BvU0w0dE1GSG1lVkVTVWtDYnJGZWx3Y2U5d0lPRGw3OE9idk1BaDJ2c2s4Y1ZyVzZMMGFtNXpWZUhFT1U2Nl9kV0pubEpBY01jZkUzQkVJMWluaElXRG1sdXZRMkFGejlvTkU?oc=5",
+      "date": "2026-12-04",
+      "source": "전기신문",
+      "category": "energy",
+      "summary": [
+        "한전, AI 가상발전소로 발전량 예측·입찰 사업화 추진",
+        "에너지 거래 디지털화 흐름 지속 주목"
+      ],
+      "ai": true
+    },
+    {
+      "title": "미래엔서해에너지, 수소혼입 시대 선제 대응…도시가스 안전관리 역량 강화",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VcUtvZ2NZeDRuMGItWlFweUc2UHdHa1J5QmFKTmlla2phTFBFMHRLOExPclJ4S0hZS2p5X1hzcHVkV1JLSVQyNGgybGZoTnlKc2p5blJlQUhtUDFQS0JCWW5QS2MtMjRaUFgzNFZINTRVdw?oc=5",
+      "date": "2026-12-04",
+      "source": "에너지데일리",
+      "category": "energy",
+      "summary": [
+        "미래엔서해에너지, 수소혼입 대비 도시가스 안전관리 강화",
+        "에너지 공급사 안전관리 투자 확대 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[사진뉴스]한전엠씨에스, 횡성 보람원에 후원금 전달",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wbktOZUlEYTNQeXV5YWlEUklCTFR1SjFsb3l2MjVwYmp2VUVTdFBqSlFkTmF4MGkwYm56TEVrLTdpbG9sT3ZPOWJld09Sb0x1Q1gyeG9yOWZnZ3c?oc=5",
+      "date": "2026-12-04",
+      "source": "강원일보",
+      "category": "energy",
+      "summary": [
+        "한전엠씨에스, 횡성 보람원에 후원금 전달",
+        "검침·빌링 계열사 사회공헌 활동 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전KPS, 환경문제 해결 아이디어·AI 콘텐츠 공모",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSzJGZ0trQmNJdXhmU2hFdDVRMTV3ekdvTHVTalEwUndVV2tZQXhRZktSZnhuTnpoelBIb0VaVzlETHlvblpIalFhYmU0Tk93ckc0RXp2X216OGN5aTZIYXFOUlBJSUNZNGRmOEd3R0lOZw?oc=5",
+      "date": "2026-12-04",
+      "source": "에너지데일리",
+      "category": "energy",
+      "summary": [
+        "한전KPS, 환경문제 해결 아이디어·AI 콘텐츠 공모 진행",
+        "그룹사 ESG·AI 활용 동향 참고 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전KDN, 전력망 보안기술 국방 드론으로 확장…국가 핵심 인프라 사이버안보 강화",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SMU9MUmRXcEZZOEczTGNybGNHU2puS1o5WmhUNUQ4QlRlMjk4dkRuRG9URUJXVHhGY3B1MFBBNGZKR3Q5MUpod3JtOHRxZUQ0RkxOMTJzYkpRc3VFOGdUeGpLVjBCNjA4aDdrOGE3TThJZw?oc=5",
+      "date": "2026-12-04",
+      "source": "에너지데일리",
+      "category": "energy",
+      "summary": [
+        "한전KDN, 전력망 보안기술 국방 드론으로 확장",
+        "핵심 인프라 사이버안보 강화 흐름 주목"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전KDN, 국방 드론 사이버 보안 강화…디지털 교육 지원 확대",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbXBnYUhaUkh3YlYtX1prYk95TmxPOGVNMWZud2ZubG8taG1za1B3X3dKVHRnNzhlTjJTVjhhVi1sVXVqRzNmQjZFZzl2cWo0ZXFZakxLZFZkUEk?oc=5",
+      "date": "2026-12-04",
+      "source": "에너지경제신문",
+      "category": "energy",
+      "summary": [
+        "한전KDN, 국방 드론 사이버 보안 및 디지털 교육 지원 확대",
+        "전력 보안·디지털 역량 확산 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한전, 미래세대 성장 지원을 위한 ‘디지털학습 지원사업’장학금 수여식 개최",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BRTBxY2JnV0M5Q0d1aW1vZlhQTF9jMS1JZDZuazN5V0Z3dDExNE1pT3lfQ1JlY0Jic1BWM0c3eWFXeTJkOFNjRm9Jald4ZHMwUk1HMTFCdHNNMmx0VEVQTlgxR0dFM21ldFE?oc=5",
+      "date": "2026-12-04",
+      "source": "한국전력신문",
+      "category": "energy",
+      "summary": [
+        "한전, 디지털학습 지원사업 장학금 수여식 개최",
+        "한전 미래세대·디지털 사회공헌 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "대전 서구, '상반기 에너지 절약 결실'... 탄소중립포인트 3,732만 원 기탁",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DeDJJRlVBMXB2SzNiWUdnbGR6dXU0LVE4NGlmalhOQ19MNlk5Xy03c3BPbmN4X19VN25vdDg2MkJJS2JybEN6akwyS1BqNmlPb3YzdllwV1ZoY0ZKYjd0b1BtY2o0Z1F6azVvNWtpUEZQbGlQ0gF0QVVfeXFMT0N4MklGVUExcHZLM2JZR2dsZHp1dTQtUTg0aWZqWE5DX0w2WTlfLTdzcE9uY3hfX1U3bm90ODYyQklLYnJsQ3pqTDJLUGo2aU9vdjN2WXBXVmhjRkpiN3RvUG1jajRnUXprNW81a2lQRlBsaVA?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴스워커",
+      "category": "local",
+      "summary": [
+        "대전 서구, 상반기 에너지 절약 탄소중립포인트 3732만원 기탁",
+        "지자체 에너지절약·탄소중립 사업 연계 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "전남광주특별시교육청, 학교 분산에너지 시설 구축 확대한다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhenZESEdQYjVHcks1QVhic1o3NGw3ZURkWmhaMktUT1NxRV9RVUVsWXk0dDZKQUJyQTVzQXBJVUdhVmtlOWFtWWFjOXQ1Sk1XMTJ4c1dQMlozUUN5WTkxYVNKS3hNQmwy?oc=5",
+      "date": "2026-12-04",
+      "source": "전남교육통",
+      "category": "local",
+      "summary": [
+        "전남광주특별시교육청, 학교 분산에너지 시설 구축 확대",
+        "교육청 분산에너지 사업 접점 확대 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "대전 서구, 탄소중립포인트 인센티브 3,732만 원 대전사회복지공동모금회 지정기탁",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvV1F3RlJId2c3RmFFYU9wNFY1ZEVOWjBaN1hreldPaWhSNlVpdjRZTUN5ZVRMWWl6Z0JsZXM5R1hfTTZWdjF1WmtMTVJaa25teGdZbWtPSk9JMzk1MFg2dXZaMVoxVWctbkJHRw?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴스인뉴스",
+      "category": "local",
+      "summary": [
+        "대전 서구, 탄소중립포인트 인센티브 3732만원 지정기탁",
+        "지자체 탄소중립포인트 운영 동향 참고 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한국에너지공대 전남광주교육청/기업재생에너지재단과 분산에너지 확산 협력.. '학교 현장 중심 탄소중립 모델 만든다'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85YmYxWXczQ1ZEdzQwX24wMEhlSUhPc1B4VEZYdlRvRFhiZUd2RnpKdjlGcTVqQXZwUllZSlo3SXM1cWFIZ2JqWnZRdHE1eGxBNHAxSHVJVkYyd1ZBMDM2Tzk0WnpIUktLbkxHUw?oc=5",
+      "date": "2026-12-04",
+      "source": "베리타스알파",
+      "category": "local",
+      "summary": [
+        "에너지공대·교육청·재단, 학교 중심 분산에너지 탄소중립 모델 추진",
+        "교육청 연계 에너지 사업 확대 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "학교가 에너지 발전소로…켄텍·교육청 등 분산에너지 맞손",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HUmtuNEZoVWE4Q1N3UGxielRKZTBqTG1aNXQ4TkhPaFZUSGlNRjVtWXd5LW8xcXZ3MVl4YlRTLWtobkhxS1ExQXhab3BvOHY0YmR4X0pUR2J2QWI1UGRXT9IBeEFVX3lxTE44Wm0xcXVSQXpMcjZtU2dfUWZvaVBVdndRWHprS1JSOUlqMzc3d0wzLXdlVmZSX1V0WWN0ak5Ubm5rNWlkVXhTMnNnX09BZzNlWFJUZmtLU24zN0JKckd5UEp2c3YzVEZLd2ZwdjFPOW9PYXNadmtORg?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴시스",
+      "category": "energy",
+      "summary": [
+        "켄텍·교육청 등, 학교를 에너지 발전소로 분산에너지 협력",
+        "학교 현장 분산에너지 확산 동향 주목 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "대전시 서구, 탄소중립포인트 인센티브 기부금 3732만 원 기탁 - 보도자료 | 기사",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMQTktTHR6eXJ5emJGR2NHR2FoU0J5eUlsRGhfVjk2QzJpa3h0cnVSZTZ5UTFfd2w3SFlDcW01TXRqZUJIeUF6ck9GcnlYenJJNXc4VDFxYkU5WTA2Q05V?oc=5",
+      "date": "2026-12-04",
+      "source": "더팩트",
+      "category": "local",
+      "summary": [
+        "대전 서구, 탄소중립포인트 인센티브 기부금 3732만 원 기탁함",
+        "지자체 탄소중립포인트 운영 사례로 전자청구 연계 영업 접점 가능함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "조폐공사-동서발전, 에너지 효율 향상 위한 협업 체계 구축",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9raU1Idi0zMmFCTklfNDl2R2VNY2JndVk4V19lY3JLUnp1QnJjY3kxSzcyeDhLOWFITERsU0k2Y2FXaDNlMC15dldQb2tLXzJibEpkY2hacEhKNDQ2akw4eWI2U2tDNVNiZWJSU2pFWdIBc0FVX3lxTE9vNzdsQTNTSDhLZ1lLak16Mk81LW4xVkVIRzd1UzlIQVpfbHJGTEx5UjZIeGNlTG9MeFQtRGNnMHBiNWY3SUJWTFc4aVVVdVo1UlZxQzFWaW5yTWVLRzJvcURoblpFVVRaWVo0bGNRUmVLbUE?oc=5",
+      "date": "2026-12-04",
+      "source": "데일리한국",
+      "category": "energy",
+      "summary": [
+        "조폐공사-동서발전, 에너지 효율 향상 위한 협업 체계 구축함",
+        "공공부문 에너지효율 협업 확산, 공공 빌링·절감 사업 동향 주시 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "동해시 \"녹색 생활 실천 문화 확산\"…탄소중립포인트제 운영",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY0ZOZW15MU9EcUx0Q2pGUjlUNmJMa1o0U280d3lVMjZNc25sZWIzN1JlOEllM3RXV2ZDLTFUaXFaWWtOMG9XWVFLdHh1V1JxcWlrcmlZbkdEWTIy?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴스핌",
+      "category": "local",
+      "summary": [
+        "동해시, 녹색 생활 실천 위한 탄소중립포인트제 운영함",
+        "지자체 탄소중립포인트 사업과 전자청구 연계 영업 기회 모색 가능함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "\"에너지 아끼고 주행거리 줄이고\"…동해시, 1641만원 인센티브 지급",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DNElsd2xIWnpfUGxLWERoWGh6Q2toSUFibmRmMkQ5MVJNQUNFTHNnZk5kRXByeXlfUWdBX21XTDJDTlhtTzE2SmI2bzJWeFhoMnR5Tw?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴스1",
+      "category": "energy",
+      "summary": [
+        "동해시, 에너지 절감·주행거리 감축에 인센티브 1641만 원 지급함",
+        "지자체 에너지절감 인센티브 사업, 빌링 데이터 활용 제안 여지 있음"
+      ],
+      "ai": true
+    },
+    {
+      "title": "한국동서발전 '조폐공사와 공공부문 에너지효율 개선' 앞선다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WWNfbW0yQ2liQkxYX2UxTmh1R1BDdU9aZk5JaGlHRVNSbzZyVkZOQjc4TUhFTkItMmtMWUlaTThodmdJLWN6NkI5amJId0lsSjBkc1FfaDl6by13Mjhacm1aeFV6S2s?oc=5",
+      "date": "2026-12-04",
+      "source": "전국구직노조신문",
+      "category": "energy",
+      "summary": [
+        "동서발전, 조폐공사와 공공부문 에너지효율 개선 추진함",
+        "공공기관 에너지효율 협력 확대, 공공 청구·절감 수요 동향 참고 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "바르게살기 창수, 무궁화 가지치기 및 연말총회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UTnpzSUozWENoUE5zRkZVaUVISjJsU3Vjdl94S0N6T291cmlHdDBTRGo3dU1LaXRVTUwxNEhyMW9iVWNFN3NBOTdRNDRyOWNab2xsdTNuZXNWdjM4TzdCMHRLN3hjdw?oc=5",
+      "date": "2026-12-04",
+      "source": "포천좋은신문",
+      "category": "local",
+      "summary": [
+        "바르게살기 창수, 무궁화 가지치기 및 연말총회 개최함",
+        "전자청구·빌링 관련성 낮음, 지역 민간단체 활동 동향 참고용임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "바르게살기 창수면위원회 무궁화 가지치기 및 연말총회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1sYkxVTjhYc01sOFdic2lsWURhd2ZJQzN2N0lmZFNHekpfbkN0bTM4MC1JRTVNWmZMVU45Wg?oc=5",
+      "date": "2026-12-04",
+      "source": "포천매일뉴스",
+      "category": "local",
+      "summary": [
+        "바르게살기 창수면위원회, 무궁화 가지치기·연말총회 개최함",
+        "전자청구 관련성 낮음, 지역사회 단체 활동 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "진안군 정천면 지역사회보장협의체, 등기구 교체로 취약계층 주거환경 개선",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pbGpqLS1taHkxc2lBMVNMeThRZm8zc2RTSzF2eFhhczBwemZzbTRzUkxNbWxjM1ZmeFRrYnBJZmVFMkY5NzU2Y0swQXJXdUVFaFJUMXJpMEt5LTdEbVkzTTIxWUI0Y2dCdGc?oc=5",
+      "date": "2026-12-04",
+      "source": "전북제일신문",
+      "category": "local",
+      "summary": [
+        "진안군 정천면, 등기구 교체로 취약계층 주거환경 개선함",
+        "취약계층 에너지복지 사업으로 지자체 연계 접점 가능성 있음"
+      ],
+      "ai": true
+    },
+    {
+      "title": "부천 범박동, 추석맞이 빗물받이 민·관 합동 일제 점검 실시",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOXhvMGxNOWd3V251U2VKbXAxODVNa1pBZF9WN29rVVNHbWQzU01rS1JXU000b290VVB5RVFTWk9iTXVhNDd3UmVNR1R5WXhVam9scmwwVlJ2d08xeG16a2liTjV4UTNxdXdKMTVwejFBa3Zzam9YcFBlUFA5dU1PbU5BbVBoRjE4U1IwTlc5T2xoNVRleFZRcmoyNC1mZGMwN3FFWnpDYVhyVzVpZ3ZTSmloSzBSeVludlJZNGFCNVluSHM1SW5UazNuNGRqM0dGT2JHY3J0d1QwcnpfcEhwaHFwWTZPWS00M2lNdG55QkpBN3Q4RkdUY3dnR2lOenhUY2pj?oc=5",
+      "date": "2026-12-04",
+      "source": "생생부천",
+      "category": "energy",
+      "summary": [
+        "부천 범박동, 추석맞이 빗물받이 민·관 합동 일제 점검 실시함",
+        "전자청구 관련성 낮음, 지자체 민관 협력 활동 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "포천시 바르게살기운동 창수면위원회, 무궁화 가지치기 및 연말총회 진행",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iaDdtVkYwSVcwcmpaWFRCVXlLemp4T3dJVjlNSXFqNkhROFdQTWQ2MXhmMkxXNnpGT3htVHdIZUVHejlfd0lfcXZFRGVheFRwaEU4bTJkNFcwUTBKX0x2YWVyQV9rZlVyTkhnakJRdkFsQQ?oc=5",
+      "date": "2026-12-04",
+      "source": "웹이코노미",
+      "category": "local",
+      "summary": [
+        "포천시 바르게살기 창수면위원회, 무궁화 가지치기·연말총회 진행함",
+        "전자청구 관련성 낮음, 지역 단체 활동 참고용 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "진해구, 연말연시·조직개편 대비 복무기강 확립 총력",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13Qm80VEtqVHVReEtSRzV1QllXRzdVVGVlWnhOU09kYkZzRFNWSlRSTFdqY3lWb2MzdzdWdTRZQnhjcmJVWXNocDI2U3FhS244LVhrX0E4Qnk0SVpUcnZ3N2Z2bmt2cFZMTHpfSUZn0gFwQVVfeXFMUENwY3JKRFlSdE1iTDBpMmdPWXJtS244NU4wd3JOVlNMTnF6cjFnUms1Qy03ZnlxVEt0R0EtalRIYUI2U1FxRDBkVDRsdEU2cUxFUzFyLUg1RUR0Q1kza1VocUt1UkVkQnBQVnUtTWhSUw?oc=5",
+      "date": "2026-12-04",
+      "source": "내외뉴스통신",
+      "category": "local",
+      "summary": [
+        "진해구, 연말연시·조직개편 대비 복무기강 확립 총력함",
+        "지자체 조직개편기 담당자 변동 가능, 영업 타이밍 조정 참고 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "순천시, 민선9기 조직개편",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YUHRVVGlFaEhiT1dKV2FNWXVCTWdObG84MnptRjROSDdiSnI0UHM3V3hTaGFqalZpSnRxMDM2YVJ4MGhtXzYyckxsWE1veDhRSmlLSVpWSl9YV2RqLUJHNlBRYUdneWItQUE?oc=5",
+      "date": "2026-12-04",
+      "source": "굿모닝투데이",
+      "category": "local",
+      "summary": [
+        "순천시, 민선9기 조직개편 단행함",
+        "지자체 조직개편으로 담당부서·접점 변경 가능, 영업 대응 점검 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "인천 영종구, 큰무리마을 LPG 사업 본격화 ... \" 연료비 최대 40% 절감 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSemRwMndaRVBXYkFZTzFRQnd0RWdZYTZVUlQ0WEFacFFWcTR6WjFwZDB2MnEwcmpyRVAxMDM4ZHRZLUE2ZjlDS0ZOYU53WWh3Yy0xSExyVHlzS3F1ZGYxSHlIeW4waWhhdDRyN0xVeWdTR0Q2NUpmbExR0gF_QVVfeXFMTVJ0Vmg4R0hQcmQ2bzk0S3o5Y2JkSjlHZDdDb3ZGb2xyMTl0eVJRX2o2ZG13aFlLOF9XcUtBRklZT0J2bElYLTJEYUxydFpKcUFrR1MtWlJabnhYaUVWTExsZlgxRnRJZ2JTZ1doWFVvQzRtSmNhOWdFeldzVHZXRQ?oc=5",
+      "date": "2026-12-04",
+      "source": "뉴데일리",
+      "category": "energy",
+      "summary": [
+        "인천 영종구 큰무리마을, LPG 사업 본격화로 연료비 최대 40% 절감 기대함",
+        "지자체 에너지 전환 사업, 에너지비용 절감 트렌드 참고용임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "대구LPG판매조합, 장학금 150만원 전달",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GMUlaY0tDUFowZmgzcm9FUjRkSjNuTnN0UktWSU1QV3FacXlrZ0JpOVRsWTl3U1U1RWVvRkcwYU9aTkRpX3VpQWx5cFNYcFk5a0RBSFhiaVFNRnRhVGlRUUNmcUI1UTNralJrcUdn0gFuQVVfeXFMT0YxSVpjS0NQWjBmaDNyb0VSNGRKM25Oc3RSS1ZJTVBXcVpxeWtnQmk5VGxZOXdTVTVFZW9GRzBhT1pORGlfdWlBbHlwU1hwWTlrREFIWGJpUU1GdGFUaVFRQ2ZxQjVRM2tqUmtxR2c?oc=5",
+      "date": "2026-12-04",
+      "source": "가스신문",
+      "category": "energy",
+      "summary": [
+        "대구LPG판매조합, 장학금 150만 원 전달함",
+        "전자청구 관련성 낮음, 에너지 업계 사회공헌 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FWWp0Q29sc3ZDSVNZTnhtRXo4ZkFQUmxmYlA4Y3RnNkVnMzVqRWNPdFhNYW9DTDViYzlvVFFzQ0hoS2NRWHByRWEyX1dwZ0tJUmRxN01zSVRhQmF6M25OR0s3aUNZUWZ2Zk5QaA?oc=5",
+      "date": "2026-12-04",
+      "source": "데일리시큐",
+      "category": "energy",
+      "summary": [
+        "자동이체 서비스 효성에프엠에스 해킹, 개인정보·계좌·카드번호 일부 유출됨",
+        "전자청구·자동이체 보안 리스크 부각, 빌링 보안 점검·대응 강화 필요함"
       ],
       "ai": true
     },
@@ -1421,6 +1901,306 @@
       "ai": true
     },
     {
+      "title": "기후부 내년 예산 25조 1,986억 원 확정…에너지 대전환 가속",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12b1pLamk5aE1WdHFVU3oyUkY5X0RSZ0lGajhkOWZ0U0V0SHRCa19FMTdTd1JlR041ajEyTUU2YUlPRGw3b3pURElUNUthMGlkd3RWYWd3blBnTGVXM3c?oc=5",
+      "date": "2026-12-03",
+      "source": "환경포커스",
+      "category": "energy",
+      "summary": [
+        "기후부 내년 예산 25조1986억 원 확정, 에너지 대전환 가속함",
+        "에너지 정책·예산 확대 흐름, 전자청구 연계 정책 수혜 동향 주시 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "동서발전-조폐공사, ‘공공부문 에너지효율 개선’ 맞손",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yV3p1bVhiZ2ZoMGQyQUdwV1RmSFVDTl9wSVRYOWl1SDdmV2VDN1EzR3FIYWVaSlRnWEVrX1VrblJoU25OQjI4c1pwb1hSNkJfWWpKZDJQbnlZTWwyS3lOSXFobmlhNGsw?oc=5",
+      "date": "2026-12-03",
+      "source": "발전산업신문",
+      "category": "energy",
+      "summary": [
+        "동서발전-조폐공사, 공공부문 에너지효율 개선 맞손함",
+        "공공기관 에너지효율 협력, 공공 청구·절감 시장 동향 참고 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[2026 환경 · 자원 · 에너지 대상] 해양환경공단, 한국환경공단 이사장상",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wY0dNTlF4N19Ed2dSZ2ZqcF8zUEh3enVlUG0tUk1MdTJ2WS1IZlE5dHRaREhKVWFlM1NMMzBmbW92X2FpWkhWOVRQZjB0LXd4dHBYTll0RDZzejBzUS1Qam9LWFN1VDJJMWtxcA?oc=5",
+      "date": "2026-12-03",
+      "source": "투데이에너지",
+      "category": "energy",
+      "summary": [
+        "2026 환경·자원·에너지 대상, 해양환경공단 한국환경공단 이사장상 수상함",
+        "전자청구 관련성 낮음, 환경·에너지 업계 포상 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "‘삼전닉스’ 조직개편에 드러난 AI 반도체 경쟁의 ‘새 판’",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfeWRhS3VVVmVrMUgtc1hSRlJKUlJ0akRZRzR0MDlMRTRhNk1PWUhUcDJBdHZzYTk5ZTZRU0xCRlZ2dnhablBpMXB5ZnJ1ZjR2Q1dDeVUwTk5rOG9IZkgwRWRzUGZMVUF00gFsQVVfeXFMTVU0Mm5BRkdCRlphYWFtb1ZmMEVJMzg5RndfNHJ2b2Vzd2xCdFBHRkFmUFRTVE5MYUYzZzFPVEh3MjNRRDhHMTl0V1I3dUEta2NGMXZKNGpod3doNVJ4bG02dUJjU1RtOUFjVFNu?oc=5",
+      "date": "2026-12-03",
+      "source": "중소기업투데이",
+      "category": "local",
+      "summary": [
+        "삼성·SK 조직개편에 AI 반도체 경쟁 새 판 드러남",
+        "전자청구 관련성 낮음, 반도체·AI 산업 전반 동향 참고용임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbkxONHpSTlJxU0lxTGMzaHFab1RhRGRaUl84Rm1nS1VESFJzcWtPcmxKQnJNXzlaSWFPYlpoZDBUaEtwX3A2UUhfeEtZVFVlbG43al85bDMzTFRGQnpMYUQ2N18yaHZWM2hiVXFvMA?oc=5",
+      "date": "2026-12-03",
+      "source": "기호일보",
+      "category": "local",
+      "summary": [
+        "SK하이닉스, 2027년 조직개편 및 임원인사 단행함",
+        "전자청구 관련성 낮음, 대기업 조직개편 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[2027 SK그룹 임원인사·조직개편]젊어진 SK, 반도체·AI 등 미래 사업 정조준",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEeDdNQ0xNc000VkxONnpaTG5LTEZVOXVQdjB2WVBnX2s5N2hiVTdpTmd1b0xmWjRsM0xvSXNQV3hIRWRwM2ZzUEN3aVZIUQ?oc=5",
+      "date": "2026-12-03",
+      "source": "전자신문",
+      "category": "local",
+      "summary": [
+        "SK그룹 임원인사·조직개편, 반도체·AI 등 미래 사업 정조준함",
+        "전자청구 관련성 낮음, 대기업 사업 재편 동향 참고용임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "'기업유치부터 통합돌봄까지' 순천시 민선9기 조직개편",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83NERZZ3RBZ0tzRW9GZjRKVEduQ3FSOUx2N0RfVXFjaHNrMElwMV9jM0h6X1l3VXRhLUh5MXJ0TE9ORWJUZ3JpT2hqdGZ6dElUdE53Y2wzOGdKNE9VMFNxZDlFS2c?oc=5",
+      "date": "2026-12-03",
+      "source": "서울경제TV",
+      "category": "local",
+      "summary": [
+        "순천시 민선9기 조직개편, 기업유치부터 통합돌봄까지 추진함",
+        "지자체 조직개편으로 사업 담당 변동 가능, 영업 접점 재확인 필요함"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 2027년 조직개편·임원인사… 미·일·대만 거점 세우고 `용인 팹` 신설",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlRUpEczBnZ09yRkZsOFhFRWlNRlBzT0dXenFpbnRjT3NPbzR6TTJ0LUhUWjBZMFZObEdWaGZGX2ZDNWV2REpkVEJTSG9DdHA0NU5xQlo2Nks3aVA2SFJfVVRWLUg?oc=5",
+      "date": "2026-12-03",
+      "source": "디지털데일리",
+      "category": "local",
+      "summary": [
+        "SK하이닉스, 2027년 조직개편으로 글로벌 거점·용인 팹 신설함",
+        "전자청구 관련성 낮음, 반도체 산업 글로벌 확장 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 2027년 조직개편…AI 메모리 기술·글로벌 고객 대응 강화",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZYXZOa0pqRDlBUExiRFNIdS1DTktQaWsyQy1fcmhtcEYzNEF4aThnSExGR1hiaEpQSll5eUdGdzJTdG1SLWZtSG93Z2xZM0g2cWtGSk5YbVFmMkxkeFZoSkZrX2JaM1ozM05N?oc=5",
+      "date": "2026-12-03",
+      "source": "파이낸셜신문",
+      "category": "local",
+      "summary": [
+        "SK하이닉스, 2027년 조직개편으로 AI 메모리·글로벌 대응 강화함",
+        "전자청구 관련성 낮음, 반도체 기술 경쟁 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 조직개편·임원인사 단행",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybmQ2dWdJMmY2Y2Rpc1dmSmg5eWItdjdGeGhEME5lUnNmSVpROFFnUXIzdkhOaE84c0w5bllOWHZtbzNjb1M2WGRzWHZwQmFjQjVJUEZVNU5uQWRMLS1lZjZUUVNMSFlDRHc?oc=5",
+      "date": "2026-12-03",
+      "source": "충청매일",
+      "category": "local",
+      "summary": [
+        "SK하이닉스, 조직개편·임원인사 단행함",
+        "전자청구 관련성 낮음, 대기업 조직개편 일반 동향임"
+      ],
+      "ai": true
+    },
+    {
+      "title": "구로구의회, 구정질문 통해 주요 현안 점검…돌봄·청년·조직개편 등 집중 질의",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXZVp0WHgwdUhncjgtd2VIbTFmU2prazVMSHpmSUQyZkZPUXYwWklnTTgxekNIMlhpN0EweTBWRF92djhwWEpqMzJDQjRkV0xqZ1ZJQlh0aGN0b3lRYkp4dXdGODB6Q1ItYW02cXRB?oc=5",
+      "date": "2026-12-03",
+      "source": "맘스커리어",
+      "category": "local",
+      "summary": [
+        "구로구의회 구정질문에서 돌봄·청년·조직개편 등 현안 집중 질의함",
+        "지자체 돌봄·복지 행정 수요 확대, 전자청구 연계 사업 기회 모색 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "순천시, 민선9기 조직개편… 방산·기업유치·돌봄 강화",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXeHMwVlNtelpKbXllbV8yR1Y5eEo5enR1ZFVxck5ORk9fOEVQWUFVQWlFeUNUbWk0cVNrV2d2UUJpOFJFYWw5Ukk4TkZncktXWkRNMEprUjVTQThiSHptVFJHQnZoVUtxM29Vcmpkd9IBb0FVX3lxTFBXeHMwVlNtelpKbXllbV8yR1Y5eEo5enR1ZFVxck5ORk9fOEVQWUFVQWlFeUNUbWk0cVNrV2d2UUJpOFJFYWw5Ukk4TkZncktXWkRNMEprUjVTQThiSHptVFJHQnZoVUtxM29Vcmpkdw?oc=5",
+      "date": "2026-12-03",
+      "source": "남도방송",
+      "category": "local",
+      "summary": [
+        "순천시 민선9기 조직개편으로 방산·기업유치·돌봄 기능 강화함",
+        "지자체 조직개편 시 복지·빌링 대행 사업 담당부서 변동 점검 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 조직개편 및 임원인사…AI 메모리 리더십 확대",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96ODduekZPZWtQR3lvR3dQUWNnZU5lT3lBd05NQzVzckRyOFlzVVJwakE1aFBvd2JmdTFYdVE4N0xqY3R1dFg0aWFPSll6eGctb1huZUlFVzYzcGI1UDZRVmE1NWdwSW82QWp6dA?oc=5",
+      "date": "2026-12-03",
+      "source": "굿모닝경제",
+      "category": "local",
+      "summary": [
+        "SK하이닉스 조직개편·임원인사로 AI 메모리 리더십 확대함",
+        "대기업 AI 중심 재편 흐름, 에너지 수요 증가 산업 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 조직개편 … 글로벌 AI 거점 확대·차세대 R&D 강화",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DNEt5aVliU0hHbGgwcFRKTW1oM3RzSld0Qm1zaDJhcGVYVEpvc096MUJaN0xWekd3VjBHT25fX0NZNnJZM0VOTFpQVS1xdm9VVG9xSHRvU1FsaVVpWENEZFY1QTVYaDBoa3dfeA?oc=5",
+      "date": "2026-12-03",
+      "source": "워크투데이",
+      "category": "local",
+      "summary": [
+        "SK하이닉스 조직개편으로 글로벌 AI 거점 확대·차세대 R&D 강화함",
+        "반도체업계 글로벌 역량 강화 추세, 에너지 정책 일반 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "순천시, 민선9기 조직개편",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83SE5EX3ctWERpWXRLUjJWVXFILVhTWFFGejM4cWVIYzRBeF84MVJQQTc1N1NzSXE0Z2JNZUIzblhUT3h1azZUOGhmNC00bEpOekpsWGYtMnBmdkJnWE1sN1dfbGExbDNQTXhLV2VOLWczbUnSAXdBVV95cUxQQkJtTFBROTY4dDN4c28zQjZVZ09nNDJ3Y2VCc2lBVlhqVEg3SjBVVHZYSkNmUVJRczJMTjZkS0paUC0zVmFIMGhRU0JnYWdJS2IzUVNCUlZoQ2xoUTkwSlJ6M2ZjM0tCN3hJSTJaU0N4cmFKSzJlQQ?oc=5",
+      "date": "2026-12-03",
+      "source": "핀포인트뉴스",
+      "category": "local",
+      "summary": [
+        "순천시 민선9기 조직개편 단행함",
+        "지자체 조직개편 시 전자청구 사업 소관부서 변경 여부 확인 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "IBK투자증권, ‘코스닥 활성화’에 맞춘 조직개편 눈길",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTFFBNjV1dF9Ob3k3WUhiQk9NVS1JTTRHXzJnbVNGbHNYalpWVUU4dE1kd3JBakttTzU0S2dXZW1JWXdJa2dmWmtmZnFMbTA4bVFiNTlCb0dNX2MtZE02M0hfUURpWG9W?oc=5",
+      "date": "2026-12-03",
+      "source": "FETV",
+      "category": "local",
+      "summary": [
+        "IBK투자증권 코스닥 활성화에 맞춘 조직개편 추진함",
+        "금융권 조직개편 동향, 전자청구 사업과 직접 관련성 낮음"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스·SKT, 2027 조직개편·임원인사 단행",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83YUFuRWpvRE9DazdrUV9Hd2FlemxJbTdfQTJnaW1ZQnQ5dHpZNWFVRVVSdmdxOHNSVWs5M2JkY2tVOVNSX1NzQnJHT2hOMWNTWU5jUFJfdWRGdmt3b0hzQlczSVZyLTA?oc=5",
+      "date": "2026-12-03",
+      "source": "여성소비자신문",
+      "category": "local",
+      "summary": [
+        "SK하이닉스·SKT 2027 조직개편·임원인사 동시 단행함",
+        "대기업 조직 재편 흐름, 에너지·산업 일반 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SK하이닉스, 2027년 조직개편…\"AI 성장 주도∙미래 성장 기반 구축\"",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzZmJDVVRfYTJwSFdNQ0pjNVc0Q1B1ZFA3TGNfUE5hNGtmQWpvTXlBMFo2cWtVRlU4aFJQTXRxY01nMDcyMG1BQndOLXNlZGktd2xzUlFQMFJBZ3RNcUNONkEzZWF5RmM?oc=5",
+      "date": "2026-12-03",
+      "source": "아이티비즈",
+      "category": "local",
+      "summary": [
+        "SK하이닉스 2027년 조직개편으로 AI 성장·미래 기반 구축함",
+        "AI 중심 산업 전환, 전력 수요 확대 관련 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "곽노정의 SK하이닉스 조직개편, AI 메모리 주도권 이어갈 미래 기술·글로벌 역량 강화",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JTG5FaHBJMjYyTE5adXNmWTlncERvbGh3TlJUbmdiR3NIZm9hNTVQb1JwUW95TTgxQ1AwaXl2bEhXT2MwSWltb0tDb0VCazhhbVd2N0dXTHI5ZDV1T1dyY1RSdENuS2VMZGVULQ?oc=5",
+      "date": "2026-12-03",
+      "source": "스마트비즈",
+      "category": "local",
+      "summary": [
+        "곽노정 체제 SK하이닉스 조직개편으로 AI 메모리 주도권·글로벌 역량 강화함",
+        "반도체업계 재편 동향, 전자청구 사업과 직접 관련성 낮음"
+      ],
+      "ai": true
+    },
+    {
+      "title": "순천시, 민선9기 조직개편 … 미래 대응·시민 체감 행정 강화 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYMmRYdWZKa3J1ZTJ2R1kxM0hPWlVON3NVOHNVaDAwZjdMY2dLTU1qVElPdFRaNXppd05SZW00dG5IV19fTDRwZEh3bw?oc=5",
+      "date": "2026-12-03",
+      "source": "더코리아",
+      "category": "local",
+      "summary": [
+        "순천시 민선9기 조직개편으로 미래 대응·시민 체감 행정 강화함",
+        "지자체 조직개편 시 복지·빌링 사업 담당부서 변동 점검 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "SKT 조직개편… 40대 현장·기술 임원 전진 배치, AIDC 완결 구조 구축",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNWGs4eFlXUS1fTzFROHRlRHVHNHZ6T2JheUpOZ3RVSkNaMG50UTJNSm1rVlBpU2o2dy12NTR1MnV3WjFaU1d5OFRVUEdMcUpsRU9PdHN4Nlh4R253RmpIMkF0SjhIRFFvX2lYV2hOaGE?oc=5",
+      "date": "2026-12-03",
+      "source": "시장경제신문",
+      "category": "local",
+      "summary": [
+        "SKT 조직개편으로 40대 현장·기술 임원 배치, AIDC 완결 구조 구축함",
+        "통신사 데이터센터 확대 추세, 전력 수요 증가 동향 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "영종구, 무의동 큰무리마을 LPG배관망 구축 추진…연료비 30~40% 절감 기대",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nX2JUQ1JsUWhRbGxIUlZmVThJbUlhY0tDd3Y4aU0yanZOTmRFTWVXNnNsazZ5Y09HR1JHeGR6U3hHNW9XalVwamFjd01BZnpxOUVwWmRQZWVrQzduckNCQVN2cnE1SVBab282Sg?oc=5",
+      "date": "2026-12-03",
+      "source": "영종뉴스",
+      "category": "energy",
+      "summary": [
+        "영종구 무의동 큰무리마을 LPG배관망 구축 추진, 연료비 30~40% 절감 기대함",
+        "지자체 에너지복지 사업 확대, 요금·절감 연계 빌링 수요 모색 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "인천 영종구, 무의동 큰무리마을 LPG배관망 구축 추진…2028년 착공 목표",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KLVYzRzZ0a1dQek5BNVMyNE9OZVo0YUcwUTQ5TFNXX25Ua19sSWdYQmNidnFaUGlBVGJPMXVtY2hCcGNqZUM0bzNZUE00Nm5HbUdqM1h0UVE0dw?oc=5",
+      "date": "2026-12-03",
+      "source": "여성종합뉴스",
+      "category": "energy",
+      "summary": [
+        "인천 영종구 무의동 LPG배관망 구축 추진, 2028년 착공 목표함",
+        "지자체 에너지 인프라 사업 추진, 지역 빌링 연계 기회 참고"
+      ],
+      "ai": true
+    },
+    {
+      "title": "난방비 40% 뚝…영종구 에너지 복지 시동",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tMHZ4TEJNZng2OHBkdXhEbi1IRHlWTzc3Ml9zY18xTGVWMWFDX2hNWUZtSWRDZVR3R24xMjlSbkwxZXdWRXNkNFByQ0RaWlFFSkNTYzRqSnlBOVZaQWZCTHJ1XzE?oc=5",
+      "date": "2026-12-03",
+      "source": "서울경제TV",
+      "category": "energy",
+      "summary": [
+        "영종구 난방비 40% 절감 목표로 에너지 복지 사업 착수함",
+        "지자체 에너지복지 강화 흐름, 요금 절감 연계 전자청구 사업 기회 전망"
+      ],
+      "ai": true
+    },
+    {
+      "title": "[2026 환경·자원·에너지 대상] 케이지에너지, 산업통상부 장관상",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQldUQ0hFRjBtdGxQUkQyLUM3MHV0ZVNSUklPbVZES1ZScGluZDVhVFVVdDhUbXhhWHR6Mm9ncFlILTdfQjRrb2k4bU9jYkhqbGhxYlp5M0R3RXJtdGpNX3ppNkZUcDJDMTV5NQ?oc=5",
+      "date": "2026-12-03",
+      "source": "투데이에너지",
+      "category": "energy",
+      "summary": [
+        "케이지에너지, 2026 환경·자원·에너지 대상 산업통상부 장관상 수상함",
+        "에너지 기업 수상 동향, 전자청구 사업과 직접 관련성 낮음"
+      ],
+      "ai": true
+    },
+    {
       "title": "참빛원주도시가스 장학금 전달",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3ajNzMkRQRHVLeUtoOHQ1cWY0YzlqYWx3MG9YSFd4cnZMYnlEN1ZUcVh4Y25EZWRQa3lzTkRsSk5XQVRYcXBqWS1Ma2NZZEFpZTVOaXY5SU81eTBrZUVLb0ZkcEwxcFE?oc=5",
       "date": "2026-12-02",
@@ -2173,6 +2953,18 @@
       "summary": [
         "창원시, 연말연시·조직개편 앞두고 공직 복무관리 강화",
         "지자체 조직개편기 행정 변화, 담당 부서 접촉 시점 참고 필요"
+      ],
+      "ai": true
+    },
+    {
+      "title": "LPG건물에 LNG보일러 설치해 사망사고…시공업자 등 금고형",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IcVFoWW5GQlJldzRRR09aVW9IaXRmd1UxdnhxS0o5WU11RTlWcDI0OXBsMzRFSG0yR0QtTXRoc3VLQ2NVYUFWTmRMWHZ2VUQtN3VERElhZ2xrcklCc1dXTdIBeEFVX3lxTE8xZnNfdjlOSDBESjVpN1NUU2FKbmRCd2Q1bTF3b1FIQ3M4R0J1OExrVXVOTl9uQ2FYUXRkRlloQ3QxQ0RYQnNPOXlEMVl5U2pEVzYtaER3QzYtNUZLQWJyNWQwV1EtRmR2OC0xVExic3lJeURvbWRoNg?oc=5",
+      "date": "2026-12-02",
+      "source": "뉴시스",
+      "category": "energy",
+      "summary": [
+        "LPG건물에 LNG보일러 설치 사망사고로 시공업자 등 금고형 선고함",
+        "에너지 안전·시공 규정 강화 동향, 지자체 에너지 사업 주의점 참고"
       ],
       "ai": true
     },
@@ -3049,798 +3841,6 @@
       "summary": [
         "원주시청 공무원노조, 내년 1월 정기인사 공정성 요구함",
         "지자체 인사 변동으로 사업 담당 창구 변경 가능성 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인카금융서비스, 2027년 조직개편·임원 인사… 심두섭 각자대표 선임",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeHRJRHU1OWQ3MWxNbVJ6YU90Ny1KSnk0djRaT3pkOXhndHp4d0Myd3c5UkZfcUt1RWNPdW05T2FfVWxqREhleF8xLXdzS0FhQ3VTRWRUQUpDYmtaU3dQTUFsX1Q0N0xJRDc00gFvQVVfeXFMUGZTRGkxdEFHOFM0M2lBUTdOa3FWMFgxMGxhR3hldm9wUEd6UnJHMFFkSjhkcjNVNHRRcy10QlN4eXRNRVNXbkhZLUpGTk1MZ2RxTkxFeXV0R3dMVExIeHhXTC1ISzRHWllBQnl2WGZ3?oc=5",
-      "date": "2026-12-01",
-      "source": "한국보험신문",
-      "category": "local",
-      "summary": [
-        "인카금융서비스, 2027년 조직개편·심두섭 각자대표 선임함",
-        "빌링·에너지 사업과 관련성 낮은 금융업계 인사 동향임"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인카금융서비스, 조직개편·정기 임원 인사 단행",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Bc3NMWGI2OG5rMjVwZHg4QmlnWnhEaU5LYVVsT3dNVDZ4U0hpb003RXhNOFVTVWM4Z3MyMHNLekV6aWtLS0RwTm4yTGxnQl9ad1I2eUtDcFNIdWFKTFdUbUdKbGdjYTNiSWk4?oc=5",
-      "date": "2026-12-01",
-      "source": "보험신보",
-      "category": "local",
-      "summary": [
-        "인카금융서비스, 조직개편·정기 임원 인사 단행함",
-        "빌링·에너지 사업과 관련성 낮은 금융업계 인사 동향임"
-      ],
-      "ai": true
-    },
-    {
-      "title": "AI에 힘 실은 조지훈표 조직개편···시의회는 ‘교육·청년’ 강조",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jdUxUa190VlJiaHpodVI4OUtYZVQ2d3ZwUElYVTRfRXhhWElka3d1YW5VSEotdmFmRHh1dFY4LWpVdUstTkV0RVdqWWt4cWVtWVU2QlVzeVVxRkJrV1B2UjU1OTBUXzNZdmduTQ?oc=5",
-      "date": "2026-12-01",
-      "source": "전민일보",
-      "category": "local",
-      "summary": [
-        "조지훈표 조직개편서 AI 강조, 시의회는 교육·청년 강조함",
-        "지자체 조직개편으로 담당 부서·창구 변동 가능성 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "밀양시, 5국 체제로 조직개편…내년 1월 시행 목표",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84VTZsN1hPTHRGYUZqZkRNQmcxU1pCMXlvWkJtQ2N5TG5ITTc1X0dCc081TWhCYktVZmd0WDF5X3ZtZm9uVVpYbXMxcVJZd1BHZHJIZTdjQl80UQ?oc=5",
-      "date": "2026-12-01",
-      "source": "경남신문",
-      "category": "local",
-      "summary": [
-        "밀양시, 5국 체제로 조직개편 내년 1월 시행 목표함",
-        "지자체 조직개편으로 사업 협의 부서 재편 대응 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "전주시 조직개편안 시의회 문턱 넘어… “조직개편 일하는 방식 바꾸는 것\" |",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42OU1peGFNM0t0TzJINzFhVEZ6ZnFxWEQxeG1EUzNvdVlmcmFhbWE5UHAwTk1TbFpGY0pVS3YxMFplamhzLXRFQVljU2s5bzdmUU4wZmVEcW9WaFJzNEp3LVY1aXJPenNaUmlnblh0OA?oc=5",
-      "date": "2026-12-01",
-      "source": "한스경제",
-      "category": "local",
-      "summary": [
-        "전주시 조직개편안 시의회 통과, 일하는 방식 전환 추진함",
-        "지자체 조직개편으로 사업 담당 창구 변경 대응 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "속초시, 민선 9기 조직개편 실시…미래 100년 성장 기반 다진다",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aekxha3I2WGU2M19vY3gtczRENVlWWnI2aUJiai0tTy1fcFhuSzg3cDA5aS1lblcxTzdXRWlmMDM0MUxDSWlGRWpSQVFLWWNjbXlUb3FQZzVQSEdXVXVObtIBYEFVX3lxTE1aekxha3I2WGU2M19vY3gtczRENVlWWnI2aUJiai0tTy1fcFhuSzg3cDA5aS1lblcxTzdXRWlmMDM0MUxDSWlGRWpSQVFLWWNjbXlUb3FQZzVQSEdXVXVObg?oc=5",
-      "date": "2026-12-01",
-      "source": "연합뉴스",
-      "category": "local",
-      "summary": [
-        "속초시, 민선 9기 조직개편으로 성장 기반 마련함",
-        "지자체 조직개편으로 담당 부서 변동 가능성 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "고성군 전문성 강화 민선 9기 첫 조직개편 추진",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZmNzT2NVNVVuSGhOX1RMZVBxXzNycUUwenV6WHRDZjdrWmtmVXNHT2FwYlIyY0dVZk0wQTEwazI1VUU1RE9JRDhiU1QyVGxuLXJDME1MZVZoWTQ?oc=5",
-      "date": "2026-12-01",
-      "source": "강원일보",
-      "category": "local",
-      "summary": [
-        "고성군, 전문성 강화 민선 9기 첫 조직개편 추진함",
-        "지자체 조직개편으로 사업 협의 창구 재편 대응 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[경주시 조직개편안 들여다보니·상] 초선 때 핵심공약 신설 시민소통 전담부서 폐지…주낙영 시장 소통 의지 약화?",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QVGNNcTZBa3pJNERBMnljNXlmdjZnMGhOZGtsM1dGN1ZGZHhpblduQm16QXhQemFLRFNzMnlyc0JrMWVDTVRhd3dkN0x3NmhLdmlqZVROQ3ZDcXduUFJOLVNoaWx4QW4wZ0hj?oc=5",
-      "date": "2026-12-01",
-      "source": "경주포커스",
-      "category": "local",
-      "summary": [
-        "경주시, 시민소통 전담부서 폐지로 소통 의지 논란 제기됨",
-        "지자체 조직개편으로 소통·민원 창구 변경 가능성 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "속초시, 내년 1월 ‘조직개편’... 4국 21과 157팀→4국 23과 164팀으로",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNeklfMzBSbnZ5Vm44cVUwMjBsWTVkN21TRXh6bGhoT0l6cmkxQjlHdUNieVZUZE9QQUpHTERONnZxZVZBdGF3OG5SdUlyQjc5WHJQRFJ3RjFxOU5xYjVyMnEybnRqVU1EMzE4cUZR?oc=5",
-      "date": "2026-12-01",
-      "source": "투어코리아",
-      "category": "local",
-      "summary": [
-        "속초시 내년 1월 조직개편, 4국 23과 164팀으로 확대함",
-        "지자체 조직개편 시 담당부서 변동 대응·협력 채널 재점검 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "AI·기부·콤팩트시티 전면에… 속초시청 조직판 완전히 바뀐다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FazRaTjh3MW9PdGphd2prTzhsX3IxbE9ZVlhZTEswR1NDcEMwb0g2UTg1UTVaZDhXLVR5VnA5dVNxQmtCeFE4VDJjOTU3YVVhZ19pcjdrQVFfSnhKdHl2eFZVZHVjOHJoU3NNNjB3eUFUdw?oc=5",
-      "date": "2026-12-01",
-      "source": "http://www.reporternside.com/",
-      "category": "local",
-      "summary": [
-        "속초시청 조직개편, AI·기부·콤팩트시티 중심 재편 추진함",
-        "AI 행정 확대 흐름, 전자청구·디지털 빌링 제안 접점 확대 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "속초시 민선 9기 첫 조직개편…정원 26명 증원",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YRHVSYW92clhnc3g3Rm5LSnpERVBJUlRmVEtiLU1yVWJ1bUJVMEh4emdOMFlyTWM2aHF0eVpRY2YyWkxUSWU5dmVnZmJHVlFTYlVj?oc=5",
-      "date": "2026-12-01",
-      "source": "شبكة تواصل الإخبارية",
-      "category": "local",
-      "summary": [
-        "속초시 민선 9기 첫 조직개편, 정원 26명 증원함",
-        "지자체 인력 증원, 신규 사업 발주 여지 모니터링 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[인터뷰] ‘제21회 LPG의 날’ 산업통상부장관 표창 받은 ㈜미래토건 정승룡 대표이사",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBycy1ibXF3X1VXbm82VmlJdTVDYV80cVBJVHdNeG5wTjk1Y0ZDMVNORUo0WFZ2VEFXTDNVOXFVNFpLdGc0QXhSd050UFZ2MUFyUlVIRVVZRGhvaEV1enB5b2djZUhPX3dxdExxNHZ3?oc=5",
-      "date": "2026-12-01",
-      "source": "가스신문",
-      "category": "energy",
-      "summary": [
-        "미래토건 정승룡 대표, LPG의 날 산업부장관 표창 수상함",
-        "LPG 업계 동향, 에너지 유통 분야 일반 참고 사항임"
-      ],
-      "ai": true
-    },
-    {
-      "title": "LPG소형저장탱크 검사 ‘DX·AX 플랫폼’ 구축 완료",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1YkN3MmJuU3BIZEg0dU9DWE5ONlF6V3BVWVZkZ3RtWVI4TTRobUdsZzk3bVpvcjE0ejZpTV9iZk8xWEpRMVVETzRUUlNKNXJ0eDdPZlg4ZG82ODRhS3BtakFtZlFJMXhqTl9N0gFrQVVfeXFMUDViQ3cyYm5TcEhkSDR1T0NYTk42UXpXcFVZVmRndG1ZUjhNNGhtR2xnOTdtWm9yMTR6NmlNX2JmTzFYSlExVURPNFRSU0o1cnR4N09mWDhkbzY4NGFLcG1qQW1mUUkxeGpOX00?oc=5",
-      "date": "2026-12-01",
-      "source": "이투뉴스",
-      "category": "energy",
-      "summary": [
-        "LPG 소형저장탱크 검사 DX·AX 플랫폼 구축 완료함",
-        "에너지 검사 디지털 전환 확산, 전자화 서비스 수요 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[신규 CTS ND 테스트 중 승인하지마세요!] 에너지 절약 혜택으로…탄소중립포인트 인센티브 지급",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PbFhFLTlfYlpuRC1xV25DMEZIRGZtNjlfZkQ1ZFl3dnhhSE1vc2hja0tLRF9RWUl6bW1kQXF2aUl0UjlYSUhaNVBnQ3R6QzZ5ODRER2JNSmFubjY5TXV0a1hJM1NfWjg?oc=5",
-      "date": "2026-12-01",
-      "source": "제민일보",
-      "category": "local",
-      "summary": [
-        "에너지 절약 실천 시 탄소중립포인트 인센티브 지급함",
-        "지자체 탄소중립 연계 청구·포인트 연동 서비스 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한일 에너지 파트너십의 미래 - 탄소중립과 에너지 공급망 회복력 강화를 위한 한일 민관 협력 강화 방안 논의",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2tkdzRSVkVzYnlVNjJNVmxYSXdDcERaNzdSdG9sSk83OTB6NFVfNWl2ZGVQblV2ck52azBFZ2xaS0dqUUItSmYtb25OTUFBUlVlNlR3amdpdUhCY0F2WXVR?oc=5",
-      "date": "2026-12-01",
-      "source": "서울Pn",
-      "category": "local",
-      "summary": [
-        "한일 탄소중립·에너지 공급망 회복력 민관 협력 방안 논의함",
-        "에너지 정책 일반 동향, 공급망·탄소중립 흐름 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "대구 온실가스 배출 58%가 건물서…\"에너지 전환·노후 건축물 개선 서둘러야\"",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83cHgxdHRjWTRkQ2VrTDVna2p3YlpNTTZhX1VKNHNpLWZ6Uk5EcnFrQ1pILWt3QzRtcHdPUTJfUnllRWhQTzRodTV0TDFxTUxPdjk5NHBOeGN6ZlBWTGJNeWdR?oc=5",
-      "date": "2026-12-01",
-      "source": "매일신문",
-      "category": "energy",
-      "summary": [
-        "대구 온실가스 58%가 건물 배출, 에너지 전환·노후 건물 개선 촉구함",
-        "건물 에너지 관리 수요로 전자청구 연계 사업 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "밀양시, 5국 체제로 조직개편…내년 1월 시행 목표",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zQ2lHTEt6RUp6cUVwZlNfYkRfak1OUlF6R3UwYjJyNnlVaE93RWNjay1qX2pWdGEzaENtTmFwM2JyQWVYWUpTd0NNU0J2VDZwNDFTY09IVG9fZzVJbGdwT1BQazFvVlk4N2ww?oc=5",
-      "date": "2026-12-01",
-      "source": "경남신문",
-      "category": "local",
-      "summary": [
-        "밀양시 5국 체제 조직개편, 내년 1월 시행 목표함",
-        "지자체 조직개편 시 담당 부서·사업 접점 재확인 필요"
-      ],
-      "ai": true
-    },
-    {
-      "title": "제주시, 탄소중립포인트제 인센티브 지급",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KcnFtREdBengtWTNvRDdnNzB4cmJWVWJfaTM0Y1FLRExNSFpKZEVLMEMxNDgzLTlaQk5tOThxVlUwdGlNbEZFLTRlQTNkV3Nua29CMTRiVWVuMXZPSU0xadIBYEFVX3lxTE1KcnFtREdBengtWTNvRDdnNzB4cmJWVWJfaTM0Y1FLRExNSFpKZEVLMEMxNDgzLTlaQk5tOThxVlUwdGlNbEZFLTRlQTNkV3Nua29CMTRiVWVuMXZPSU0xaQ?oc=5",
-      "date": "2026-12-01",
-      "source": "연합뉴스",
-      "category": "local",
-      "summary": [
-        "제주시, 탄소중립포인트제 인센티브 지급 시행함",
-        "지자체 탄소포인트 사업 확대, 전자청구 연계 인센티브 접목 여지 있음"
-      ],
-      "ai": true
-    },
-    {
-      "title": "'쓰레기통' 된 빗물받이...\"바다로 가기 전에 막아야\"",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fV0lPMnNiZXJOYlc0b0hhV2hzTklmc3BPOHRLNjg5dkdaQXZkZ1ZIYWR0TWhMSF9IcFI4QWk1cGNIcC1aUHhXS2dKd0RiaWswUXlXTWdtMkNLblI1SDJYeU5IcVJZYnE0WHlVcWhn0gFyQVVfeXFMUFJ1d1lBM0E5dEdkWEEyTlp5UFhSdHhGaFFVdnp4STFpNl9VZjk4TmREamJJY2lKZ3d6VXk5QTZYblRVUmZUT2M1cnJBdzB4aC00QzRnVHhSNEZFbmdHaDRZdFdKOHlNV1BDc281T1IxREl3?oc=5",
-      "date": "2026-12-01",
-      "source": "뉴스펭귄",
-      "category": "energy",
-      "summary": [
-        "쓰레기통 된 빗물받이, 바다 유입 전 차단 필요성 제기됨",
-        "환경·도시관리 이슈로 에너지·빌링 관련성 낮음, 일반 동향 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "석유화학용 LPG물량 급감…1~3분기도 LPG수요 감소세 여전",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5VWJyQkRyZTFOaTZmcWU3a28wMEdxQ3FJQ1F2R3RaX2toZHlEaXRRWm8tYkZJSlJra0E0cG1LMEh3c3R6M0tWS1Mycm05RjQwWUlNdm9MX1phNXNRdEJZcmZXd0gwRk3SAWtBVV95cUxPVno3VGhnel92Z0FUenQ3aXM2VTZxMUN6SUJtblJhckdORUl4c19DWkpmbHlLaTRmTHREQnd1OXFLUTNBSThnQkgzenFVTGpMV1Z3RmVIelAwWU9ja1NFV1ZQbXJyV241ZHpPQQ?oc=5",
-      "date": "2026-12-01",
-      "source": "이투뉴스",
-      "category": "energy",
-      "summary": [
-        "석유화학용 LPG 물량 급감, 1~3분기 LPG 수요 감소세 지속됨",
-        "LPG 수요 위축 지속, 전력 등 대체 에너지 전환 흐름 주목 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "박원종 전남광주특별시의원 \"주민 체감 LPG 지원, 추경서 챙겨야\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUWJGR3VpNVdKSWVTRnFTSk10WG01YjlxZDlHZXoxV3BneThZWlBRRzZuaGJNUm5hT0JMTTdpRkJFMm9YOUVvdTdrVmF5NUpReEh0RWM1TndFTVA1?oc=5",
-      "date": "2026-12-01",
-      "source": "뉴스핌",
-      "category": "local",
-      "summary": [
-        "박원종 시의원, 주민 체감 LPG 지원 추경 반영 촉구함",
-        "지자체 에너지복지 예산 확대 기류, 공공 요금지원 사업 기회 전망함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KDN 감사실, 내부통제경영대상 감사품질부문 수상",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIQ1NhM21SaDItMnQ2MVB6UDM5N0F6YmMzYm1jcDV4S0R4RHAtVEpiY2lRX3kwamJtUVJPbmJ0b19EY21aZVpuNEttM2hHZmlpZU5pb2pISUNoQXMwdlltUmxsZmZiZWVFd3RhQzYtRG5qdw?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지데일리",
-      "category": "energy",
-      "summary": [
-        "한전KDN 감사실, 내부통제경영대상 감사품질부문 수상함",
-        "그룹사 내부통제·품질관리 역량 강화 동향으로 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인천 남동구, 공유재산 매각·전기요금 개선으로 9억7500만원 절감",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTGpWRTVQUU1DRnJXZ3VYLXdRNjRUY3BXUUJTUVhpdzFIOGVGcGtwWmVUTHNhTDdhcEdrSDFDbENxcDF3MTBOWkVqdHpoRURON080cXNRMXNFcTktVm96OFVrc0s?oc=5",
-      "date": "2026-11-30",
-      "source": "매일일보",
-      "category": "energy",
-      "summary": [
-        "인천 남동구, 공유재산 매각·전기요금 개선으로 9억7500만원 절감함",
-        "지자체 전기요금 절감 수요 확대, 전자청구 제휴 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "동신대-한전 그룹사, 배전계통 혁신정책 논의",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYUkVCRGQxLW4tdUVuT0NaT2FUd2Fqa1ZnWDBCcWxUcjFhNGU4WFRJZGtqODJuNEZPdGdhR05nVm9zMUNfeXJTODZFVVpHeXgzeDdUT0FJOUxaNEHSAWBBVV95cUxOWHFDY2pZNXZWVGVtbWs1LVpuX29OOG1LU1h6bTZkbE9fdnZRVGp0M0JTMlhRVkpydjFKS1ZSMUNHSUFtUThrUWp4c0xjWVk3R2VzRE5IMlZlTHIzSW9oZUU?oc=5",
-      "date": "2026-11-30",
-      "source": "연합뉴스",
-      "category": "energy",
-      "summary": [
-        "동신대-한전 그룹사, 배전계통 혁신정책 논의함",
-        "배전망 혁신 정책 흐름, 전력 인프라 디지털화 동향으로 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "품질분임조 30년째 대통령상…한전KPS 명성 이어갔다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRFNqUW4wVjUwUmItaElSOWJUVzJlZzRDVVhzZ0s4UUx2MlBiWllnSXk4SkJBVXh1MWV6WFREWlVhUTMzN3NSTGFUajhRMDFDM2Z1a3dvRF9Qb25ZWFJhMkFZamFGLXVFN0dSMtIBcEFVX3lxTE5EcUdNNVJNcEVheFBZXzlxMVZfVGRKXzFFR1FvNXpFRncwR1lhWVpGanpScWwzV3dOUklacFdGWFNOd3htRjZaVUdjWmZqY2tpeV9oSndvYVJGT1g1S0xNQVpHRXV0UlRSdVRYUjlfNkk?oc=5",
-      "date": "2026-11-30",
-      "source": "전기신문",
-      "category": "energy",
-      "summary": [
-        "한전KPS 품질분임조, 30년째 대통령상 수상하며 명성 이어감",
-        "그룹사 품질경영 기조 지속, 서비스 품질관리 벤치마킹 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "무안군, 탄소중립포인트제 우수···에너지부 장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZekNqdVpWLVIwdDZ1UG0xakZCX2Rfd19CY0wzbzNuemV6NktEdjQ3WmcxT0d6Yy1YLWtXaDhxaUFZbUVKVWVvTTRTcnM3Szc1a0dxN2lIclF2LWN3TktPeWRIcTVMby1u?oc=5",
-      "date": "2026-11-30",
-      "source": "녹색경제신문",
-      "category": "local",
-      "summary": [
-        "무안군, 탄소중립포인트제 우수로 에너지부 장관상 수상함",
-        "지자체 탄소중립·에너지복지 사업 확대, 빌링 연계 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전원자력연료, UAE 원전서 추가 6주기 확보… 연료 공급 넘어 기술 파트너로",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qZHNvaDJUNlNSTklENDdqWmdsRGJUSno2Q0pXRUtleWZfQ2hiMFdhQld3ZHZHVkkxT2F4QmZJQnhJWDBLUzNoV2E3WV8taXYxZmVSdG8zR3ZNdUJ4WTFKRzRIM01UdWhsZlNIV2xnN1BXdw?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지데일리",
-      "category": "energy",
-      "summary": [
-        "한전원자력연료, UAE 원전서 추가 6주기 확보해 기술 파트너로 도약함",
-        "그룹사 해외사업 확대, 원전·에너지 산업 전반 호재로 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[기획]전기요금, 산업 경쟁력 고려한 '핀셋 지원' 시급",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IcXNKUjdnUlRXVW53bEprY1JWbG1GNmttekVSMnV4em8yRU8yMmxRNlJQeV9ieHc2dFE0XzlURVhaMm1TZDJkTHA4SHJDUUlGU25QT3BuV0FHd1hoZ2IwZDZCeEM?oc=5",
-      "date": "2026-11-30",
-      "source": "매일일보",
-      "category": "energy",
-      "summary": [
-        "전기요금, 산업 경쟁력 고려한 핀셋 지원 시급하다는 기획 보도함",
-        "요금체계 개편 논의 심화, 전자청구 요금안내 기능 수요 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "울산 남구의회, 정부에 산업용 전기요금 최대 인하 촉구",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jdXpzSXNGeUNUV0hJVEFhWDlRRmN4ZFBEUjNxNzZQUmlEX3Z3ekxKQ0VpbEpfRXZzeVZpYTRFZ2xqWTdvRmZPR2l3ajh0M1I3OEVWSlFNckYwaDjSAWBBVV95cUxQc3hJSjh4T2gzTUwyc1RfWm01U1d2RV9TNks4S1pTbkgxVkwzc3FJUW41cW9NMGJ4ZlpLZUhuTE1MWm53YUphU1NrSXRDa0VxUk94ZXIyVnRLU29YVDg4V2w?oc=5",
-      "date": "2026-11-30",
-      "source": "연합뉴스",
-      "category": "energy",
-      "summary": [
-        "울산 남구의회, 정부에 산업용 전기요금 최대 인하 촉구함",
-        "산업용 요금 인하 요구 확산, 요금 민감도 상승 동향으로 주목함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전원자력연료, UAE 원전에 6주기 추가 공급 따냈다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMHAydmpLT2VsN1E5S0xscHFSanhMLVBiV2ZmdzlIaUF2YWlHXzRkVGZ4Q29JTHlOc0Fqc0I3UmRkM3lzc3k4ZW9ENnI5OC00M2FuVHVjcFR4VnJyc3lFd1ZZMElxc0RSQzJFatIBcEFVX3lxTE9jdk5xZ3kwWWdIYjMtVjlSbW5GMjlRNDRpTFJfb3FIRFJCVlFGbjJDcjEteFZ1N2pPY2ExbUlPSmhhazBpamF1cjI0WjhfNWJ0aThkZjBWckRneXF2SFF1V1RDNEk1d0EtejlqVXc1MnU?oc=5",
-      "date": "2026-11-30",
-      "source": "전기신문",
-      "category": "energy",
-      "summary": [
-        "한전원자력연료, UAE 원전에 6주기 추가 공급 따냄",
-        "그룹사 해외 수주 지속, 원자력 연료 사업 경쟁력 확인함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진한다",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nV1Z0dmRNLWFUcWRZbGRMalJrYlVYWk5vbTFDR0FjdzV4Y2lJVjh1dy04SnI0UHN6VWxLNWxQUzBtMlFfUjNjSFdaei1RYVZkTTlWaXpTTVUzTG5uREMxT1VTLURsM1JMVGc?oc=5",
-      "date": "2026-11-30",
-      "source": "AI타임스",
-      "category": "energy",
-      "summary": [
-        "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진함",
-        "그룹사 AI·자동화 도입 가속, 디지털 전환 흐름으로 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한국섬진흥원·한전산업개발·해양교통안전공단, 보훈·에너지복지 상생 실천",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAySnYtWEtFbnNQRk1WRWNMdzQwZmZPRTM0RXFRSVRsRENFazNsR2NvMUtsVnZZNG9XMFptbGFCek43TTlDanVYamVaZVhvQmp5MHZPOVJvY2EwWUJGZ1p0QTdoS0FGMGFyQkxLakVDanNHQQ?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지데일리",
-      "category": "energy",
-      "summary": [
-        "한국섬진흥원·한전산업개발 등, 보훈·에너지복지 상생 실천함",
-        "에너지복지 협력 확대, 지자체 복지사업 연계 기회로 주목함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "경북대·LG전자, 에어솔루션·에너지 인재 양성 협약",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XeUdQVHNuMW9pNVplUXQtSnVpbVUtQ2gzd0lUMEpocXp1TVZaeGY0bGdvRnVXc2s5NW9NT2d4QWFKdmZQakdhUHF0bmN4elZxTVNyNUhneEM5UndTOGVNS3RNcjAzQ3NENEZsMjNKaw?oc=5",
-      "date": "2026-11-30",
-      "source": "경북일보",
-      "category": "energy",
-      "summary": [
-        "경북대·LG전자, 에어솔루션·에너지 인재 양성 협약 체결함",
-        "에너지 인재 양성 협력 동향으로 산업 일반 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전원자력연료, UAE 바라카 원전 6개 주기 추가 공급 확정",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NVFdqUE0xRFlUZVlNRVphMUlFSUJGVVNFRW5wVF9KUGVkQkxDeUVSdk5QcllBVDlYd2JuMWYzMFJibmZ1WGVTeGRvVHAxNkQ5M3lqa2hueGdidmxlTDdfdkE1RXpsN3ZJdlB2eTdJRXA?oc=5",
-      "date": "2026-11-30",
-      "source": "연합인포맥스",
-      "category": "energy",
-      "summary": [
-        "한전원자력연료, UAE 바라카 원전 6개 주기 추가 공급 확정함",
-        "그룹사 해외 장기공급 확보, 원전 사업 안정성 강화 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전원자력연료, UAE 바라카 원전 추가 6기 연료 공급 확정··· 장기파트너십 강화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6QnpWX2dnUlVOM1FWdVdkR2tRc2QtVGVLZGU3LUFBZUZUNG1WQm1qMW5VYTBrbEdFNEVOTTV4ck96ZFRVa0w4V1pNSTlFanlqZ050cng0aDIwRXF6cHZ3N3hJUFQ?oc=5",
-      "date": "2026-11-30",
-      "source": "일렉트릭파워",
-      "category": "energy",
-      "summary": [
-        "한전원자력연료, UAE 바라카 원전 6기 연료 공급 확정하며 파트너십 강화함",
-        "그룹사 글로벌 파트너십 확대, 에너지 수출 동향으로 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "무안군, ‘탄소중립포인트제 우수 지자체’ 선정...기후에너지환경부 장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EZzM2M002WkRSbzVhSjBNTXZfWlF2MFdJY0tNcW82REIybndhOV9mdWlDQVJid21BMWtZU3Q0TXJMR19MenN3Mkt0aVFzRWhzN29UbGVwcHkwd3hJaXdEZ3JZcHpDNUNl?oc=5",
-      "date": "2026-11-30",
-      "source": "https://www.2news.co.kr/",
-      "category": "local",
-      "summary": [
-        "무안군, 탄소중립포인트제 우수 지자체로 기후에너지환경부 장관상 수상함",
-        "지자체 탄소중립 포인트 사업 활성화, 빌링 연계 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "18년째 이어온 도시가스업계 겨울 '소확행' 나눔...삼계탕·샌드위치 배식부터 이불·쌀 전달까지",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OdlhzNFJSQ2NyUXZBVmxiZlhuQ0JlU2pJend4UGRzdUNXUlA2S1RGYXFQdjdvUW81cF9pcDE4bURNZkdnc2g2bzNqZWxCRnVrY055VXpZaTlTM1VsX2dlTE5nT1RYeTg?oc=5",
-      "date": "2026-11-30",
-      "source": "산경e뉴스",
-      "category": "energy",
-      "summary": [
-        "도시가스업계, 18년째 겨울 나눔으로 삼계탕·이불·쌀 등 전달함",
-        "에너지업계 사회공헌 동향, 지역 상생 활동 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KPS, 국가품질경영대회서 품질경쟁력우수기업 1등급 선정…‘8년 연속’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPVmFVeHZrMkhuWHlrOXJhSU1ueW9fNmd3QnJnYkhaQlNjaDQxQUYyWEtvMHl0a0c1X2FmdTRISER4TXBib18ycGlKWW5DM3c5cWJ2MWpUOE8zeGNsNkJocGM1Qi1XTzVqTVd0d9IBcEFVX3lxTE4xOV9fd1JhV1hwdjQ3OW1XNVVyMnJhZDVxOURmT05NVDVfajgtVERleTNUbjhtWldsMnVIelVUWTBGTEFySi10QWE3aVgzbVFOMThlZldxN1RXeExLNFpVXzlLQzdBcWJyazUyMERfbUs?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지플랫폼뉴스",
-      "category": "energy",
-      "summary": [
-        "한전KPS, 국가품질경영대회 품질경쟁력우수기업 1등급 8년 연속 선정됨",
-        "그룹사 품질경영 지속, 서비스 품질 벤치마킹 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "동신대, 한전 그룹사와 배전계통 혁신정책 세미나…차세대 배전망관리시스템 등 공유",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwZ0hFQW9uY0xMNllSVE9uN09nUEIyMG5vdHBBZDNJVXZGTWNudFpaLVp4ZjRVMllfakdOdzBWTVlJbUNGc1pVMVJndDlrdw?oc=5",
-      "date": "2026-11-30",
-      "source": "전자신문",
-      "category": "energy",
-      "summary": [
-        "동신대, 한전 그룹사와 차세대 배전망관리시스템 등 혁신정책 세미나 개최함",
-        "배전망 디지털화 논의 확대, 전력 데이터 활용 동향으로 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전·국립생태원, 안정적 전력공급과 멸종위기종 보호에 힘 모은다",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xYnNiaV9ZU2Y3SGx0WlpYeHg5YzNnanN6NDZhcDcwQVBhUGt3NkpqYUJ3ZGNNdDI4WFZlMnFCRFhEREtOUkdQbWlyRHA3eGZYaG9wRHB0NXdBeGFQVm1TQW5Rb1Y?oc=5",
-      "date": "2026-11-30",
-      "source": "일렉트릭파워",
-      "category": "energy",
-      "summary": [
-        "한전·국립생태원, 안정적 전력공급과 멸종위기종 보호에 협력함",
-        "한전 ESG·생태 보호 협력 동향으로 공공사업 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전원자력연료, 바라카 원전에 6개 주기 원자력연료 공급 확정…우수한 역량 재확인",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McFRkZUdNTkVrb3FtX09FQ2hmRnRSeHh2d0FTSl9XQ2p6aTUxWThhc1U2ZDc3NDQtQ0lzc0hSMnNnd3NDVi1hOEhfaFhjZVpycDUzcmxiZTk2S3d1UzBIU3MwbmZjdnFMOUJrNdIBcEFVX3lxTE1oMkpINGdKLXlSRU1TOWJ3X2pncHlQQ2VxemQxUy1DWGkzdHFLaGZwSXk0UzRjUDk0b0VTaUZ0VlpoemFPU2ZEQ1k0Tk0wcWlLV2JESVZVYlNOZmNGaHlZUmQzVTlJWmxxcmN1TW5EZHM?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지플랫폼뉴스",
-      "category": "energy",
-      "summary": [
-        "한전원자력연료, 바라카 원전 6개 주기 공급 확정하며 역량 재확인함",
-        "그룹사 해외 원전 연료 공급 지속, 사업 안정성 강화 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전MCS, 영등포노인종합복지관에 후원금 전달",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HdXB6dE84VHlTclIwYjNkNG1TRTF2bjdGNUs0M3p2T2FrM1ctalQ4ZGtxeXgxbTQtSElZbWVZalRiS0xTRFlaY0hMcUs0MDZxSklQcmpDYmlzNC1v?oc=5",
-      "date": "2026-11-30",
-      "source": "영등포신문",
-      "category": "energy",
-      "summary": [
-        "한전MCS, 영등포노인종합복지관에 후원금 전달함",
-        "검침 자회사 사회공헌 동향, 지역 복지 연계 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한수원·한전 등 내년 자체 연구개발 1.89조원 투자 권고",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16R3BQNnJ5ZUxVS2RRalB4QVEyTmcwdExyR3pNdjNrd3pmQjFLN1V3RmxCYU5JMU94cHdXaGJCaDIyYWNYcjF3MkZ0dFdua2NwUm51SXJ1WF9LZw?oc=5",
-      "date": "2026-11-30",
-      "source": "파이낸셜뉴스",
-      "category": "energy",
-      "summary": [
-        "한수원·한전 등 내년 자체 연구개발 1.89조원 투자 권고 받음",
-        "그룹사 R&D 투자 확대, 디지털·에너지 기술 수요 증가 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[포토뉴스]참빛원주도시가스사, 횡성지역 가스사용 가구 대학생 장학금 전달",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRlYzeE5iSGZkTHVnYW9wcm1vN2xsM0RoRmVjN2VxNFo2YWZFeHZSZ2huUWJMNnhqSTlKbTBjbUZWZUlUY0dDZ1VGaFdycVZ5cDR6cVFIRkkzQ0U?oc=5",
-      "date": "2026-11-30",
-      "source": "강원일보",
-      "category": "energy",
-      "summary": [
-        "참빛원주도시가스사, 횡성지역 가스사용 가구 대학생 장학금 전달함",
-        "에너지업계 지역 장학·상생 활동 동향으로 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "광주시 도시가스 보급률 91.3%…여전히 소외된 84곳",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uQm5uN2tXLTh6Uk0zQTFjaERwZnI1R2tVNjFwelA4R3l0M0Y2d2U0N0dFemlqY1FjVzlFd2paRTFJaGlBTWNoN0ZfSjZNZ3dpZ1Z1TlRRNTZYaU1zYWZZdVE0M1oyWDA?oc=5",
-      "date": "2026-11-30",
-      "source": "광주뉴스",
-      "category": "energy",
-      "summary": [
-        "광주시 도시가스 보급률 91.3%, 소외지역 84곳 남아 있음",
-        "에너지 소외지역 복지 수요 지속, 지자체 사업 참고 필요함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인천 남동구, 유휴부지 매각·전기요금 절감으로 9억7500만원 재정효과",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTTZKcE0zd3NlRm5nRXNJUnE1MkE0SFYyYjdHSnd1NGo0TVJaR1JNZTVBT3lLNDFpSW9EZVUtU0VUbEJCeFZiWEpJYUpfeFo0U3YwbWZ6Q3cyZ1htcVM1VFRCSkhySjBp?oc=5",
-      "date": "2026-11-30",
-      "source": "녹색경제신문",
-      "category": "energy",
-      "summary": [
-        "인천 남동구, 유휴부지 매각·전기요금 절감으로 9억7500만원 재정효과 거둠",
-        "지자체 전기요금 절감 니즈 확대, 전자청구 제휴 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KPS, 국가품질경영대회서 ‘품질명가’ 입증",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00MkJ6Q2tHUktEbEp6VXU1Q29MMW82WFRjcnBCV3pvRFNSNWRvbXBDajBVd3BpdWJ1LVBuN3N0NEpXaGdOM1ZnWjJSVWRHc3F6cGVMU1VucTRaLWRzNDdDcGF5SmphZ3kyTXhNYWtB?oc=5",
-      "date": "2026-11-30",
-      "source": "투데이에너지",
-      "category": "energy",
-      "summary": [
-        "한전KPS, 국가품질경영대회서 품질명가 입증함",
-        "에너지 공기업 품질경쟁력 강화 동향 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "잠자는 땅 팔고 새는 전기요금 막고…인천시 남동구, 재정 효율 높인다",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZlJNRmRtaE9wSmJINVAzMzhNekV2WXp4eGtQQ0RfeXVKVUh3aWFBRmttOU9TQ2N5RTZUZzVsYTFOSkUzUVgwU2E3Y1B0SUtWVkpiOVFTYXhrNFRpc0pQSXB3?oc=5",
-      "date": "2026-11-30",
-      "source": "경기신문",
-      "category": "energy",
-      "summary": [
-        "인천 남동구, 유휴부지 매각·전기요금 누수 차단으로 재정 효율화함",
-        "지자체 전기요금 절감 수요 확대, 빌링관리 제안 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인제군 기린면 서리 1.5㎞ 태양광 안심가로등 설치",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81b05DeUoxQjdhR2xYRV91MGlrMjF1WkdQMm5oQ1pMWlJyd3ZBQzlRbVJUTnJBTTY4MUtZNU9lVDhpbzBfaFF1LUhmUDhGQlRTWm9MUGVEb1lOLVhtV0tJSERiZERwczQ?oc=5",
-      "date": "2026-11-30",
-      "source": "강원도민일보",
-      "category": "local",
-      "summary": [
-        "인제군 기린면 서리 1.5㎞ 태양광 안심가로등 설치함",
-        "지자체 태양광 가로등 전력관리·요금정산 연계 가능성 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "원전·전력ICT·설비정비 ‘품질 K-파워’ 통했다...한수원·한전KDN·한전KPS, ICQCC 금상 동반 석권",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01YWtRdEdVTkJ4VFNYRWJzeDh4R2IySWdJZTRCZWpEeFdiYmI2dDB0X0ZsdW5OVUtveEZjeVM0Vl9ZUF9hOEo4cXY1aks2NW9iNWR1WHktZHJyUDlBRl82NnA0d1NsODg?oc=5",
-      "date": "2026-11-30",
-      "source": "산경e뉴스",
-      "category": "energy",
-      "summary": [
-        "한수원·한전KDN·한전KPS, ICQCC 금상 동반 석권함",
-        "전력ICT 품질 역량 부각, 전자청구 기술협력 동향 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "\"2040년까지 전력망 투자 179조 필요\"…한전이 '전기료 인상' 외치는 이유",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Pa0M2cVV6THRDYmZWX3JnNm45TFZHVnZfNFVHOENRTlFRR0trTHJTOGh1N242dHBKWG85WU5jLUR3QUQwcnN1QXZaY3I5OWJhLVJPQVJmRkoyTzloWDRyMXlYOW8xMW1fSzJwdVFkc1k1Y1NhYkFVTNIBfkFVX3lxTE56aC1VbV93U3QtYzExV05xZnNEUmVhaXNucWRHU1RMY0ZRVnNwNGZyUEFVand5NG9tYmVweGs0Vll6SHB2XzZuajJDLUJoQ2FydU56TW5EUXdpaTFiUW1rMU1XVklCRDNYTXZYeFR1b29kVXRyOUlzVWZONUdNQQ?oc=5",
-      "date": "2026-11-30",
-      "source": "머니투데이",
-      "category": "energy",
-      "summary": [
-        "한전, 2040년까지 전력망 투자 179조 필요하다며 전기료 인상 주장함",
-        "요금 인상 시 전자청구·요금 민감도 상승, 영업 포인트 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "홍종수 수원시의원 “도시가스 보급, 사업성보다 공익성 우선해야”",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1T0EzTkxEVF9BZk1rVTdFX3Z4bnVBc19NanhFR0JFenRYSFZLT0tKSGZWRlpIYzloM3kwUGJiT0hacjdlVE5KdzlzOFJGQkRfaTA3dEdnbEFibXpvY29sYkEtX0puTUZC?oc=5",
-      "date": "2026-11-30",
-      "source": "일간경기",
-      "category": "energy",
-      "summary": [
-        "홍종수 수원시의원, 도시가스 보급 공익성 우선 강조함",
-        "에너지 보급정책 공익성 중시 기조 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "수원특례시의회 홍종수 의원, “도시가스 보급사업, 사업성보단 공익성 우선해야”",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZnNVRzZYaW9IT2NueHIzb0pYZWg2NnNLaThpbm5rdXdxWVNfSzJwZFZtdEI4T2VHZDd0bjlTa05PNDFPMGJ2aHJoM2h1dFd4MzZwVk10RXYycDdKcHJSMkkzWU9FUUtnYUZ1MEdOcVZpRmZEbXVaWlpRTzM1WkZoUTMtcXl2MTlrTlNUb2o2TmxsQQ?oc=5",
-      "date": "2026-11-30",
-      "source": "성남포커스",
-      "category": "energy",
-      "summary": [
-        "수원시의회 홍종수 의원, 도시가스 보급 사업성보다 공익성 우선 주장함",
-        "공공 에너지 서비스 공익성 강화 동향 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "경북대·LG전자, 차세대 에어솔루션·에너지 기술 개발 맞손",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HLXc4blNlUmJLcWVSNEpaenFzVnIzaTgyNmt0LUdyYzh5Q09GMWFCdHlGUlhEV0lISUpacmIwNEd1dEFwMEJLRUtkYVhHVXFWSU9oR0pwVEx5NEgxMkRlbm9n?oc=5",
-      "date": "2026-11-30",
-      "source": "매일신문",
-      "category": "energy",
-      "summary": [
-        "경북대·LG전자, 차세대 에어솔루션·에너지 기술 개발 협력함",
-        "에너지 기술 산학협력 일반 동향 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "거제 청년축제서 에너지 절약 알렸다…탄소중립포인트 가입 안내",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6cHN2MWx5Q3M4QWxMX1F2WVF2UXpOZEFTNkhCbXpUR0RPQi0yV25MNlduNll0cWZhMVFPYmx4U1FZOWFiQXFwT3Bwb0tUeGZva3Zna2FLS2RfLTZ3TDVOOTliRjgxUm51YU5CeEFHejQ?oc=5",
-      "date": "2026-11-30",
-      "source": "거제타임즈",
-      "category": "local",
-      "summary": [
-        "거제 청년축제서 에너지 절약·탄소중립포인트 가입 안내함",
-        "지자체 탄소중립포인트 연계 빌링 서비스 접점 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "인천 남동구, 유휴부지 매각·전기요금 절감으로 재정 효율 높인다",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWbkJ5Q01kVHJ5bmp0NTBtdGFMTkRKa2V1UmJkdWFpbU9GZXI1aDdvMWk0Yld3UHhsQ2I3MUFsZno3QzNTeFFBQ3lQOC10cXVnMFIzcXBFVC0yaW01UUNJbmlCR3FTVFpXZ1FCMkNn?oc=5",
-      "date": "2026-11-30",
-      "source": "중부일보",
-      "category": "energy",
-      "summary": [
-        "인천 남동구, 유휴부지 매각·전기요금 절감으로 재정 효율 제고함",
-        "지자체 전기요금 절감 관심 확대, 빌링 제안 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "한전KPS, 국가품질경영대회서 30년 연속 대통령상 수상",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sOUxrN19ZQ3piX0otbS1JX2xNakVzSHI3ZWI2dHRIV1VWeHRaejJ0WkVyaXZ6bGtaLWJtQUMyZXZPQnh4WDQ2VHlmU3ZzaVhUZ1RoajVjRDZCSU5Qd1ItYnZHYVY3cGctZEF3dXRKZlo?oc=5",
-      "date": "2026-11-30",
-      "source": "에너지코리아뉴스",
-      "category": "energy",
-      "summary": [
-        "한전KPS, 국가품질경영대회서 30년 연속 대통령상 수상함",
-        "전력 공기업 품질경영 지속성 참고 가능함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "동신대 한국전력/한전KDN과 배전계통 혁신 정책 세미나 개최.. 재생에너지 수용성 높인다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnbEIxY2NSX0FnUlZWV203REZWV3FkTm43RWQwVEZ1OG5SamljTDJGQjJEdzN4cGUtcDdTRUZKb2pYOWJ1aUJnSkdVN2tUbEp4eVZ0SktJSkdaa1ZqeEQ5djRjMkJyM2wtOG1sdg?oc=5",
-      "date": "2026-11-30",
-      "source": "베리타스알파",
-      "category": "energy",
-      "summary": [
-        "동신대·한전·한전KDN, 배전계통 혁신 정책 세미나로 재생에너지 수용성 제고함",
-        "배전·전력ICT 정책 협력 동향, 빌링 연계 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "무안군, 탄소중립포인트제 우수···에너지부 장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNucHZnS3Q3dm9tRVZ1eE5qcW5lZm5qc0w5bDljbVNtWHUxTC1YMk9TUFgxZGRfd1FvQnBuelhBODVzVXlPc3FYeXB5WVktTjFjc0JDd2NkU1BkU3RNaG5ZRFcxcWc?oc=5",
-      "date": "2026-11-30",
-      "source": "녹색경제신문",
-      "category": "local",
-      "summary": [
-        "무안군, 탄소중립포인트제 우수로 에너지부 장관상 수상함",
-        "지자체 탄소중립포인트 사업 활성화, 연계 서비스 기회 전망"
-      ],
-      "ai": true
-    },
-    {
-      "title": "강동구, 자원순환센터로 ‘2026 대한민국 지방자치 혁신대상’ 환경·탄소중립 혁신 부문 최우수상 수상",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54V0liaGlKNGFGbkhtWXd5akdVeXYxQWYtTHJaSlBDaWR6dGpHS0hMMXV3aWUxbzcwajIwOFNRZ2tVRVFZYWdTNmw5bFBXMGdXdWxCcnNhN1UxTXU4bkxWS0p0QVJYcF83VjJaVks3LWs?oc=5",
-      "date": "2026-11-30",
-      "source": "산경일보",
-      "category": "local",
-      "summary": [
-        "강동구, 자원순환센터로 지방자치 혁신대상 환경·탄소중립 부문 최우수상 수상함",
-        "지자체 탄소중립 혁신 사업 확대 동향 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[무안군 소식] 2026년 탄소중립포인트제 우수 지자체 선정 등",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnM0tDdFl0dUwtTlZDV1M2V016ZUE0RUl2OUdUdXhYZ0VKbENHR0c2X1F4aHNOLUYzQTY2dG0zMzBRSEJudVE2YnpUbHV6dVVGV1BuNzBMek15bC1idEF0UG5iOS1XUzVEcFBBWGNZQXZQY0HSAXdBVV95cUxPWTJKeXJHdGVOZWNyUHoya2tZbE5HQndDelV6T3A0bHBMcVROeGhiZHBQS3hYRjZrcGFsZEhaamtPMDBIQnIyakdrUHlCSHFjbXN4SkxjT2kxTGdIUUpJajVQUGJoOTdFWnBma0h2RTQ2aWtkS3I4Yw?oc=5",
-      "date": "2026-11-30",
-      "source": "뉴스프리존",
-      "category": "local",
-      "summary": [
-        "무안군, 2026년 탄소중립포인트제 우수 지자체 선정됨",
-        "지자체 탄소중립 사업 확산, 빌링 연계 가능성 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[기획] 한전, 수소부터 초전도까지···에너지 대전환 길 연다",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XTnpsbDE4ZXdsNUFEXy16ZGNmOC0xMHM3Mkx1enNsQzNTZFIxcDllZU9qczg1RDlGSUtjVHphb0pTUHYwMjkyVnNLUmdLX0trejA0WWhZVkM1cUZ4U3Exa3Y4aWZ5aU4xblNhdjNB?oc=5",
-      "date": "2026-11-30",
-      "source": "투데이에너지",
-      "category": "energy",
-      "summary": [
-        "한전, 수소·초전도 등 에너지 대전환 추진함",
-        "전력산업 전환 기조 속 전자청구 수요 변화 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "[뉴스워커_하나카드] 광고 시청·포인트 적립 결합…하나머니 ‘보물찾기’ 서비스 출시",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5OGpWYkJxUHBRa1hIYVZhX3lvT3o5cEU0dFNNYmJVSWlvWEtJY1FZWDRjZUdBTWFQRFN5TTBZLUNXV2FYLWhvcmx1d2ZqVXBORnpiOHEtV2hQNXRWM1FYRDdrUndOdDcxRDZNR2VzNkdpalE50gF0QVVfeXFMUHk4alZiQnFQcFFrWEhhVmFfeW9PejlwRTR0U01iYlVJaW9YS0ljUVlYNGNlR0FNYVBEU3lNMFktQ1dXYVgtaG9ybHV3ZmpVcE5GemI4cS1XaFA1dFYzUVhEN2tSd050NzFENk1HZXM2R2lqUTk?oc=5",
-      "date": "2026-11-30",
-      "source": "뉴스워커",
-      "category": "local",
-      "summary": [
-        "하나카드, 광고 시청·포인트 적립 결합한 하나머니 보물찾기 출시함",
-        "포인트·광고 결합 서비스 모델, 빌링 부가서비스 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "군산시, 공공부문 탄소중립 실천 위한 부서별 에너지지킴이 교육 실시",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lajZESEFkN2U2cktlMklvU0EtWi1aUFNuckczb09LcnFIZW9Yay1yRDBoSVRLZmJfWFFDVEhKbmlnT1JiYnRTOUkwbDVlSUJYbXliYjZQOFpuR2po?oc=5",
-      "date": "2026-11-30",
-      "source": "아시아뉴스통신",
-      "category": "local",
-      "summary": [
-        "군산시, 부서별 에너지지킴이 대상 탄소중립 실천 교육 실시함",
-        "공공부문 에너지 절감 활동 확대 동향 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "무안군, 탄소중립포인트제 우수 지자체 선정",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54OHJMRVg4eW0xY2V5WG5FN2lZaUpYWi14OFYwQmh6aGlvVF9IV29fcnl5d3U3Uy1kMDdJUkh0R0I1YVJJT20tV0dyRkZReHdzRzJnWHZ0N0QwWXJBVmMyelZZbnFwRWJiYzA0ODR4WmdyZw?oc=5",
-      "date": "2026-11-30",
-      "source": "중앙이코노미뉴스",
-      "category": "local",
-      "summary": [
-        "무안군, 탄소중립포인트제 우수 지자체 선정됨",
-        "지자체 탄소중립 포인트 사업 연계 서비스 기회 참고함"
-      ],
-      "ai": true
-    },
-    {
-      "title": "성북구 돈암1동, 빗물받이 낙엽 걷어내 침수 예방",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MYlpUbjRaYWU5SzhFS2VDLTRCVG5PYUpNQ2pqNnlaVXJ4X1RsLUZ3bzdhZDM4VFBOQm5VZ0NwNUVCWjFMd0xqcmpUYVM3eTlsNjNwYkxxNXRMOG84MlJ6S3FhM0wzOXYwc3lsUFkzSQ?oc=5",
-      "date": "2026-11-30",
-      "source": "뉴스파이어",
-      "category": "energy",
-      "summary": [
-        "성북구 돈암1동, 빗물받이 낙엽 걷어내 침수 예방함",
-        "지자체 생활밀착 환경관리 일반 동향 참고 가능함"
       ],
       "ai": true
     }
